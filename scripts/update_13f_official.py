@@ -73,7 +73,8 @@ def parse_table(xml):
         except (ValueError,TypeError):continue
         if value_usd_thousands<0:continue
         rows.append({"issuer":issuer,"cusip":cusip,
-              "reported_value_usd_thousands":value_usd_thousands,
+              "reported_value_raw":value_usd_thousands,
+              "value_unit":"USD or USD_thousands unresolved; SEC changed guidance in 2023",
               "reported_shares_or_principal":shares,
               "put_call":put_call or None})
     return rows
@@ -135,7 +136,7 @@ def compare_manager(rec,index):
         for h in filing.get("holdings",[]):
             key=(h["cusip"],h.get("put_call") or "")
             if key not in d:d[key]=dict(h)
-            else:d[key]["reported_value_usd_thousands"]+=h["reported_value_usd_thousands"]
+            else:d[key]["reported_value_raw"]+=h["reported_value_usd_thousands"]
         return d
     if not current:return []
     latest=positions(current);prior=positions(former) if former else {}
@@ -155,7 +156,7 @@ def compare_manager(rec,index):
            "report_date":current["report_date"],"filing_date":current["filed_date"],
            "source_url":current["source_url"],"is_current_position_claim":False,
            "share_volume_verified":False,
-           "warning":"13F quarter-end holdings are lagged. Change in reported market value is NOT necessarily trading activity."})
+           "warning":"13F quarter-end holdings are lagged. Raw value units may differ before/after 2023 and are not compared as trades."})
     if former:
         for key,h in prior.items():
             if key not in latest:
@@ -175,6 +176,7 @@ def build(records,issuer_names,date):
        "limitations":["13F holdings are lagged and omit cash, derivatives and many non-US assets",
                       "Only unique exact issuer-name matching; unlinked CUSIP must not be guessed",
                       "13F market-value increases are not evidence of purchases",
+                      "Raw 13F value field units are not normalized when ambiguous; no price-size comparisons",
                       "No purchase action is automatically approved"]}
 
 def main():
