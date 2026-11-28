@@ -172,7 +172,7 @@ def prepare(today,listing_doc,master,state,base_tickers=(),limit=MAX_PER_RUN):
             "listed_issuer_count":len(listings),"scan_budget":limit,
             "selection_method":"dated_13f_leads_then_rotating_sec_list",
             "no_universe_completeness_claim":True,
-            "candidates":[dict(row,seed_reason="historical_13f" if row["ticker"] in mentions else "rotation",
+            "candidates":[dict(row,seed_reason=("official_13f_dated" if mentions.get(row["ticker"],{}).get("official_managers") else "historical_13f" if row["ticker"] in mentions else "rotation"),
                      historical_13f=mentions.get(row["ticker"])) for row in selected]}
     next_state={"schema":"ciip-discovery-state-v1","cursor":cursor,
                 "last_scanned":dict(state.get("last_scanned",{})),
