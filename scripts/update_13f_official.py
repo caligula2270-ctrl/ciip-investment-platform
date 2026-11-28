@@ -134,8 +134,8 @@ def compare_manager(rec,index):
         d={}
         for h in filing.get("holdings",[]):
             key=(h["cusip"],h.get("put_call") or "")
-            e=d.setdefault(key,dict(h))
-            if e is not h:e["reported_value_usd_thousands"]+=h["reported_value_usd_thousands"]
+            if key not in d:d[key]=dict(h)
+            else:d[key]["reported_value_usd_thousands"]+=h["reported_value_usd_thousands"]
         return d
     if not current:return []
     latest=positions(current);prior=positions(former) if former else {}
