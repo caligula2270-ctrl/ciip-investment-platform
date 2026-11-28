@@ -23,7 +23,17 @@ class TestModelAudit(unittest.TestCase):
         self.assertEqual(set(r["issuers"]),{"ADBE","MSFT","V","MA","TXN"})
         self.assertEqual(r["original_P0_corrected"],6)
         self.assertEqual(r["original_P0_total"],6)
-        self.assertEqual(r["new_material_issues"],0)
+        # Original corrections and later filing-drift alerts are independent:
+        # a newly filed 10-Q must never make historical remediations fail or
+        # be silently suppressed just to satisfy a zero-P0 assertion.
+        self.assertEqual(r["new_material_issues"],sum(
+            x["severity"]=="P0" for x in r["issue_log"]))
+        for ticker,entry in r["issuers"].items():
+            sec_status=self.fixture()["audits"]["companies"][ticker]["filing_status"]
+            if sec_status!="latest_filing_metadata_matches":
+                self.assertTrue(any(
+                    f["severity"]=="P0" and "SEC filing changed" in f["detail"]
+                    for f in entry["findings"]),ticker)
         for ticker,x in r["issuers"].items():
             checks=[c for c in x["checks"] if c["name"].startswith("DCF arithmetic")]
             self.assertEqual(len(checks),3)
