@@ -5,24 +5,24 @@ Datos reportados, recuentos estimados, precios del proveedor e hipótesis DCF se
 
 | Ticker | Precio 23/10 USD | Conservador | Base | Optimista | Dilución central, millones | Estado |
 |---|---:|---:|---:|---:|---:|---|
-| MSFT | 492.85 | 74.42 | 167.99 | 389.84 | 7,449.55 | SCREEN-GRADE |
+| MSFT | 492.85 | 74.46 | 168.07 | 390.02 | 7,446.19 | SCREEN-GRADE |
 | ADBE | 234.79 | 117.25 | 265.78 | 570.72 | 389.70 | SCREEN-GRADE |
 | V | 429.56 | 102.76 | 210.64 | 433.54 | 1,896.90 | SCREEN-GRADE |
 | MA | 666.96 | 185.16 | 383.66 | 743.59 | 877.01 | SCREEN-GRADE |
 | TXN | 281.85 | 23.28 | 97.40 | 221.88 | 920.77 | SCREEN-GRADE |
 
 ## MSFT — Microsoft
-Acciones: 7425.545491 + 24 FY2026 treasury method stock-award equivalents. Banda 7,425.545 – 7,503.545 millones.
-Fuentes: https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm.
+Acciones: Oct 22 2026 current basic 7,426.194552m plus Q1 FY2027 stock-award EPS incremental dilution 20m (weighted-average; provisional). Banda 7,426.195 – 7,504.195 millones.
+Fuentes: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm.
 Comparación con cierre de mercado: provider_unverified_close.
 Flujo base: Start with FY2026 CFO 182,935 − CAPEX 115,948 − SBC 12,405 − finance lease principal cash 3,101 = 51,481m, preserving economic maintenance/growth CAPEX and avoiding a 65% unexplained starting uplift. Forecast 13% annual first stage is explicitly a stress assumption, not reported guidance..
 
 | Escenario | FCF neto después de reserva M USD | Crec. 1-5 | Crec. 6-10 | Ke | Terminal | Valor USD | Banda dilución USD | Terminal % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| conservador | 45,000 | 6.0% | 3.0% | 12.0% | 2.0% | 74.42 | 73.89–74.66 | 41.4% |
-| base | 51,481 | 13.0% | 7.0% | 10.0% | 2.5% | 167.99 | 166.78–168.53 | 56.0% |
-| optimista | 67,000 | 18.0% | 9.0% | 8.5% | 3.0% | 389.84 | 387.04–391.10 | 67.3% |
-Flujo anual de partida requerido para justificar el precio con hipótesis base: 151,035.2 M USD (valor implícito inverso, no previsión).
+| conservador | 45,000 | 6.0% | 3.0% | 12.0% | 2.0% | 74.46 | 73.88–74.66 | 41.4% |
+| base | 51,481 | 13.0% | 7.0% | 10.0% | 2.5% | 168.07 | 166.77–168.52 | 56.0% |
+| optimista | 67,000 | 18.0% | 9.0% | 8.5% | 3.0% | 390.02 | 387.01–391.07 | 67.3% |
+Flujo anual de partida requerido para justificar el precio con hipótesis base: 150,963.4 M USD (valor implícito inverso, no previsión).
 
 Pendientes:
 - Current fully diluted share count has not been certified

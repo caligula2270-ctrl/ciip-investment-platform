@@ -705,6 +705,43 @@
       "ticker": "ADMA"
     },
     {
+      "cik": "0001820953",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001820953.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Sector-specific accounting and valuation model not yet validated",
+        "Current diluted share capital not reconciled",
+        "No checked live price, intrinsic value, debt/cash bridge or forecast"
+      ],
+      "metrics": {
+        "fcf_positive_years": 3,
+        "fiscal_year_end": "2026-06-30",
+        "net_margin_pct": 133.65,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": 28.88,
+        "revenue_cagr_pct": 26.76,
+        "years_available": 5
+      },
+      "name": "Affirm Holdings, Inc.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": 70,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6141",
+      "sic_description": "Personal Credit Institutions",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AFRM"
+    },
+    {
       "cik": "0000008177",
       "decision_ready": false,
       "detected_at": "2026-10-26",
@@ -844,6 +881,42 @@
       "sic_description": "Retail-Family Clothing Stores",
       "status": "SPECIALIST_REVIEW",
       "ticker": "AEO"
+    },
+    {
+      "cik": "0000880266",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0000880266.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Sector-specific accounting and valuation model not yet validated",
+        "No checked live price, intrinsic value, debt/cash bridge or forecast"
+      ],
+      "metrics": {
+        "fcf_positive_years": 5,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": 7.21,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": 5.91,
+        "revenue_cagr_pct": -2.46,
+        "years_available": 5
+      },
+      "name": "AGCO CORP /DE",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": 62,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "manufacturing_specialist",
+      "sic": "3523",
+      "sic_description": "Farm Machinery & Equipment",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGCO"
     },
     {
       "cik": "0001070494",
@@ -1066,6 +1139,42 @@
       "sic_description": "Cutlery, Handtools & General Hardware",
       "status": "SPECIALIST_REVIEW",
       "ticker": "ACU"
+    },
+    {
+      "cik": "0001495932",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001495932.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Sector-specific accounting and valuation model not yet validated",
+        "No checked live price, intrinsic value, debt/cash bridge or forecast"
+      ],
+      "metrics": {
+        "fcf_positive_years": 5,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": -0.48,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": -0.45,
+        "revenue_cagr_pct": 6.06,
+        "years_available": 5
+      },
+      "name": "AGNT, Inc.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": 50,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6531",
+      "sic_description": "Real Estate Agents & Managers (For Others)",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGNT"
     },
     {
       "cik": "0001013871",
@@ -1725,6 +1834,78 @@
       "ticker": "AEVA"
     },
     {
+      "cik": "0001439222",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001439222.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Sector-specific accounting and valuation model not yet validated",
+        "No checked live price, intrinsic value, debt/cash bridge or forecast"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": -764.01,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": -873.87,
+        "revenue_cagr_pct": 55.95,
+        "years_available": 5
+      },
+      "name": "AGIOS PHARMACEUTICALS, INC.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": 15,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "pharma_specialist",
+      "sic": "2834",
+      "sic_description": "Pharmaceutical Preparations",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGIO"
+    },
+    {
+      "cik": "0001831097",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001831097.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Sector-specific accounting and valuation model not yet validated",
+        "Current diluted share capital not reconciled",
+        "No checked live price, intrinsic value, debt/cash bridge or forecast"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": -6.6,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": -7.81,
+        "revenue_cagr_pct": 40.52,
+        "years_available": 5
+      },
+      "name": "agilon health, inc.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": 15,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "8090",
+      "sic_description": "Services-Misc Health & Allied Services, NEC",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGL"
+    },
+    {
       "cik": "0001104506",
       "decision_ready": false,
       "detected_at": "2026-10-26",
@@ -1980,6 +2161,42 @@
       "sic_description": "Pharmaceutical Preparations",
       "status": "SPECIALIST_REVIEW",
       "ticker": "ADCT"
+    },
+    {
+      "cik": "0001156041",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156041.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Sector-specific accounting and valuation model not yet validated",
+        "Current diluted share capital not reconciled",
+        "No checked live price, intrinsic value, debt/cash bridge or forecast"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": -7172.43,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": -7000.77,
+        "revenue_cagr_pct": -25.46,
+        "years_available": 5
+      },
+      "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": 0,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "1311",
+      "sic_description": "Crude Petroleum & Natural Gas",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGIG"
     },
     {
       "cik": "0001675149",
@@ -4515,6 +4732,630 @@
       "ticker": "AETR"
     },
     {
+      "cik": "0002087035",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002087035.json"
+      ],
+      "exchange": "unverified",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "AfterNext Acquisition I Corp.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6770",
+      "sic_description": "Blank Checks",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AFNX"
+    },
+    {
+      "cik": "0001903870",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001903870.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Forafric Global PLC",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "industrial_specialist",
+      "sic": "2040",
+      "sic_description": "Grain Mill Products",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AFRI"
+    },
+    {
+      "cik": "0001771007",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001771007.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Afya Ltd",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "8200",
+      "sic_description": "Services-Educational Services",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AFYA"
+    },
+    {
+      "cik": "0001308648",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001308648.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "FIRST MAJESTIC SILVER CORP",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "1040",
+      "sic_description": "Gold and Silver Ores",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AG"
+    },
+    {
+      "cik": "0002081206",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002081206.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "AGI Inc",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6029",
+      "sic_description": "Commercial Banks, NEC",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGBK"
+    },
+    {
+      "cik": "0002060016",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002060016.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Agencia Comercial Spirits Ltd.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "distribution_specialist",
+      "sic": "5180",
+      "sic_description": "Wholesale-Beer, Wine & Distilled Alcoholic Beverages",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGCC"
+    },
+    {
+      "cik": "0001098972",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001098972.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": -17.66,
+        "revenue_cagr_pct": -21.17,
+        "years_available": 5
+      },
+      "name": "AGENUS INC",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "pharma_specialist",
+      "sic": "2836",
+      "sic_description": "Biological Products, (No Diagnostic Substances)",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGEN"
+    },
+    {
+      "cik": "0001178819",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001178819.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "ALAMOS GOLD INC",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "1040",
+      "sic_description": "Gold and Silver Ores",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGI"
+    },
+    {
+      "cik": "0002134090",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002134090.json"
+      ],
+      "exchange": "unverified",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Aggreko Inc.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "4991",
+      "sic_description": "Cogeneration Services & Small Power Producers",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGKO"
+    },
+    {
+      "cik": "0002074973",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002074973.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Agility Robotics, Inc.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "manufacturing_specialist",
+      "sic": "3569",
+      "sic_description": "General Industrial Machinery & Equipment, NEC",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGLT"
+    },
+    {
+      "cik": "0000845877",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0000845877.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 5
+      },
+      "name": "FEDERAL AGRICULTURAL MORTGAGE CORP",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6111",
+      "sic_description": "Federal & Federally-Sponsored Credit Agencies",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGM"
+    },
+    {
+      "cik": "0002020932",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002020932.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "AgomAb Therapeutics NV",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "pharma_specialist",
+      "sic": "2836",
+      "sic_description": "Biological Products, (No Diagnostic Substances)",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGMB"
+    },
+    {
+      "cik": "0001705402",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001705402.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "AGM GROUP HOLDINGS, INC.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "software_candidate",
+      "sic": "7371",
+      "sic_description": "Services-Computer Programming Services",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGMH"
+    },
+    {
+      "cik": "0001423689",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001423689.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 5
+      },
+      "name": "AGNC Investment Corp.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6798",
+      "sic_description": "Real Estate Investment Trusts",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGNC"
+    },
+    {
+      "cik": "0001273813",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001273813.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 5
+      },
+      "name": "ASSURED GUARANTY LTD",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6351",
+      "sic_description": "Surety Insurance",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGO"
+    },
+    {
+      "cik": "0001446159",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001446159.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "SIC sector classification provisional; specialist model not audited",
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": "2025-12-31",
+        "net_margin_pct": -186053.45,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": -144404.49,
+        "revenue_cagr_pct": -45.51,
+        "years_available": 5
+      },
+      "name": "AXE COMPUTE INC.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "financial_specialist",
+      "sic": "6199",
+      "sic_description": "Finance Services",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGPU"
+    },
+    {
+      "cik": "0001499505",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0001499505.json"
+      ],
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Adecoagro S.A.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "0100",
+      "sic_description": "Agricultural Production-Crops",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGRO"
+    },
+    {
+      "cik": "0002009233",
+      "decision_ready": false,
+      "detected_at": "2026-11-28",
+      "evidence": [
+        "https://data.sec.gov/api/xbrl/companyfacts/CIK0002009233.json"
+      ],
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "investment_signal": null,
+      "limitations": [
+        "Incomparable/incomplete annual 10-K metrics"
+      ],
+      "metrics": {
+        "fcf_positive_years": 0,
+        "fiscal_year_end": null,
+        "net_margin_pct": null,
+        "normalized_3y_fcf_usd": null,
+        "operating_margin_pct": null,
+        "revenue_cagr_pct": null,
+        "years_available": 0
+      },
+      "name": "Agroz Inc.",
+      "origin": "rotation",
+      "price_data_verified": false,
+      "price_target_usd": null,
+      "quality_score_screen": null,
+      "sector_model_status": "not_applicable",
+      "sector_profile": "unclassified",
+      "sic": "0100",
+      "sic_description": "Agricultural Production-Crops",
+      "status": "INSUFFICIENT_DATA",
+      "ticker": "AGRZ"
+    },
+    {
       "cik": "0000004962",
       "decision_ready": false,
       "detected_at": "2026-10-26",
@@ -5145,11 +5986,11 @@
       "ticker": "YPF"
     }
   ],
-  "generated_on": "2026-10-29",
+  "generated_on": "2026-11-28",
   "last_batch_sec_downloaded": 24,
   "last_batch_size": 24,
   "readiness": "RESEARCH_SCREEN_ONLY_NOT_RECOMMENDATIONS",
   "schema": "ciip-automatic-discovery-radar-v1",
   "scope": "SEC-listed US equity issuers, rotating incremental sampling",
-  "total_unique_candidates_seen": 144
+  "total_unique_candidates_seen": 168
 }

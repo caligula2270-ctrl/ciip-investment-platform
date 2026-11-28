@@ -1,8 +1,8 @@
 {
   "schema": "ciip-per-share-valuation-v1",
-  "generated_at": "2026-11-28T04:46:34.000380+00:00",
+  "generated_at": "2026-11-28T16:57:17.266399+00:00",
   "as_of": "2026-11-28",
-  "source_review_as_of": "2026-10-24",
+  "source_review_as_of": "2026-11-28",
   "evidence_urls": {
     "inputs": "audits/per_share_inputs.json",
     "audit": "audits/latest.json",
@@ -27,22 +27,22 @@
         "verified": false
       },
       "data_price_status": "provider_unverified_close",
-      "filing_source_status": "newer_or_different_filing_needs_review",
-      "source_newer_than_assessed": true,
+      "filing_source_status": "latest_filing_metadata_matches",
+      "source_newer_than_assessed": false,
       "denominator": {
-        "anchor_basic_m": 7425.545491,
-        "anchor_date": "2026-07-23",
-        "anchor_source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
-        "incremental_earnings_dilution_m": 24,
-        "incremental_period": "FY2026",
-        "formula": "7425.545491 + 24 FY2026 treasury method stock-award equivalents",
+        "anchor_basic_m": 7426.194552,
+        "anchor_date": "2026-10-22",
+        "anchor_source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        "incremental_earnings_dilution_m": 20,
+        "incremental_period": "Q1 FY2027",
+        "formula": "Oct 22 2026 current basic 7,426.194552m plus Q1 FY2027 stock-award EPS incremental dilution 20m (weighted-average; provisional)",
         "as_converted_m": null,
-        "central_m": 7449.545491,
-        "low_m": 7425.545491,
-        "high_m": 7503.545491,
-        "upper_stress_basis": "Nonvested awards 78m at 2026-06-30 are not all incremental; 24 FY diluted increase vs basic, upper bound adds 78m to basic, never both simultaneously",
+        "central_m": 7446.194552,
+        "low_m": 7426.194552,
+        "high_m": 7504.194552,
+        "upper_stress_basis": "78m earlier outstanding awards is an upper-stress proxy only, not added to the 20m EPS dilution",
         "confidence": "modelled_not_certified",
-        "status": "dated_basic_and_annual_eps_reconciled",
+        "status": "current_oct2026_basic_plus_quarter_2026_dilution_provisional",
         "evidence": [
           {
             "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
@@ -51,6 +51,16 @@
               "basic_at_date": 7425545491,
               "FY2026_dilutive_award_equivalents_m": 24,
               "unvested_awards_m": 78
+            }
+          },
+          {
+            "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+            "location": "10-Q cover Oct22 2026 and Note 2 EPS Q1FY2027",
+            "values": {
+              "basic_outstanding_oct22_2026": 7426194552,
+              "basic_weighted_q1_m": 7426,
+              "incremental_stock_awards_q1_m": 20,
+              "diluted_weighted_q1_m": 7446
             }
           }
         ]
@@ -63,7 +73,15 @@
         "derived_owner_cash_m": 54582,
         "forward_base_justification": "Start with FY2026 CFO 182,935 − CAPEX 115,948 − SBC 12,405 − finance lease principal cash 3,101 = 51,481m, preserving economic maintenance/growth CAPEX and avoiding a 65% unexplained starting uplift. Forecast 13% annual first stage is explicitly a stress assumption, not reported guidance.",
         "finance_lease_principal_2026_m": 3101,
-        "forward_owner_cash_2026_m": 51481
+        "forward_owner_cash_2026_m": 51481,
+        "latest_interim": {
+          "period": "Q1FY2027",
+          "CFO_m": 58000,
+          "cash_capex_m": 39367,
+          "SBC_m": 3134,
+          "lease_commitments_not_started_m": 364600,
+          "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+        }
       },
       "forward_convention": "owner_cf1_m is gross pre-projection annual cash; deduct analyst recurring acquisition reserve before applying g1; this is not subtracting prior spent acquisition cash twice",
       "scenario_values": {
@@ -77,14 +95,14 @@
           },
           "owner_cash_after_recurring_reinvestment_m": 45000,
           "equity_aggregate_musd": 554411.38,
-          "equity_per_share_usd": 74.42,
+          "equity_per_share_usd": 74.46,
           "share_count_sensitivity": {
             "low_dilution_value_usd": 74.66,
-            "high_dilution_value_usd": 73.89
+            "high_dilution_value_usd": 73.88
           },
           "terminal_weight_pct": 41.35,
-          "implied_price_to_value_pct": 662.2,
-          "margin_price_to_value_pct": -562.2,
+          "implied_price_to_value_pct": 661.9,
+          "margin_price_to_value_pct": -561.9,
           "cashflows": [
             47700.0,
             50562.0,
@@ -108,14 +126,14 @@
           },
           "owner_cash_after_recurring_reinvestment_m": 51481,
           "equity_aggregate_musd": 1251446.37,
-          "equity_per_share_usd": 167.99,
+          "equity_per_share_usd": 168.07,
           "share_count_sensitivity": {
-            "low_dilution_value_usd": 168.53,
-            "high_dilution_value_usd": 166.78
+            "low_dilution_value_usd": 168.52,
+            "high_dilution_value_usd": 166.77
           },
           "terminal_weight_pct": 56.01,
-          "implied_price_to_value_pct": 293.4,
-          "margin_price_to_value_pct": -193.4,
+          "implied_price_to_value_pct": 293.2,
+          "margin_price_to_value_pct": -193.2,
           "cashflows": [
             58173.53,
             65736.089,
@@ -139,10 +157,10 @@
           },
           "owner_cash_after_recurring_reinvestment_m": 67000,
           "equity_aggregate_musd": 2904161.59,
-          "equity_per_share_usd": 389.84,
+          "equity_per_share_usd": 390.02,
           "share_count_sensitivity": {
-            "low_dilution_value_usd": 391.1,
-            "high_dilution_value_usd": 387.04
+            "low_dilution_value_usd": 391.07,
+            "high_dilution_value_usd": 387.01
           },
           "terminal_weight_pct": 67.26,
           "implied_price_to_value_pct": 126.4,
@@ -161,12 +179,13 @@
           ]
         }
       },
-      "base_cash_required_to_match_last_price_musd": 151035.2,
+      "base_cash_required_to_match_last_price_musd": 150963.4,
       "additional_issues": [
         "CAPEX FY2026 is massive relative to CFO",
         "Cash owner proxy assumes datacenter cycle change",
         "Lease commitments and customer economics need model detail",
-        "Finance lease principal deducted once, new capitalized lease assets NOT added to current cash CAPEX if future principal handled."
+        "Finance lease principal deducted once, new capitalized lease assets NOT added to current cash CAPEX if future principal handled.",
+        "Oct 2026 10-Q new cash CAPEX and $364.6bn not-yet-commenced datacenter leases require separate long-run renewal model; no silent Q1 annualization."
       ],
       "next_required_checks": [
         "Current fully diluted share count has not been certified",
@@ -367,8 +386,8 @@
         "verified": false
       },
       "data_price_status": "provider_unverified_close",
-      "filing_source_status": "latest_filing_metadata_matches",
-      "source_newer_than_assessed": false,
+      "filing_source_status": "newer_or_different_filing_needs_review",
+      "source_newer_than_assessed": true,
       "denominator": {
         "date_basic": "2026-07-21",
         "date_conversion": "2026-09-18",
@@ -592,8 +611,8 @@
         "verified": false
       },
       "data_price_status": "provider_unverified_close",
-      "filing_source_status": "latest_filing_metadata_matches",
-      "source_newer_than_assessed": false,
+      "filing_source_status": "newer_or_different_filing_needs_review",
+      "source_newer_than_assessed": true,
       "denominator": {
         "date_basic": "2026-07-27",
         "source": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000083/ma-20260630.htm",

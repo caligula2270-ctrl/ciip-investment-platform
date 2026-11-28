@@ -1,6 +1,6 @@
 {
   "schema": "ciip-economic-bridges-v2",
-  "as_of": "2026-10-29",
+  "as_of": "2026-11-28",
   "existing_dcf_immutable": true,
   "overall_status": "ECONOMIC_BRIDGES_PARTIAL_FORECAST_NOT_SIGNED",
   "companies": {
@@ -57,7 +57,7 @@
       "economic_issues_open": 3
     },
     "MSFT": {
-      "legacy_base_per_share_unchanged_usd": 167.99,
+      "legacy_base_per_share_unchanged_usd": 168.07,
       "valuation_approved": false,
       "portfolio_action_allowed": false,
       "hard_data_checks": [

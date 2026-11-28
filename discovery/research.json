@@ -1,7 +1,7 @@
 {
   "as_of": "2026-11-28",
   "companies": {
-    "ADXN": {
+    "AFNX": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -11,16 +11,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "Addex Therapeutics Ltd.",
+      "name": "AfterNext Acquisition I Corp.",
       "quality_score": null,
       "scenario_approved": false,
-      "sector": "pharma_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001574232.json",
+      "sector": "financial_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002087035.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "ADXN",
+      "ticker": "AFNX",
       "value_per_share_usd": null
     },
-    "AEBI": {
+    "AFRI": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -30,111 +30,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "Aebi Schmidt Holding AG",
+      "name": "Forafric Global PLC",
       "quality_score": null,
-      "scenario_approved": false,
-      "sector": "manufacturing_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002048519.json",
-      "status": "INCOMPLETE_HISTORY",
-      "ticker": "AEBI",
-      "value_per_share_usd": null
-    },
-    "AEC": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "ANFIELD ENERGY INC.",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001519469.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AEC",
-      "value_per_share_usd": null
-    },
-    "AEE": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "AMEREN CORP",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002910.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AEE",
-      "value_per_share_usd": null
-    },
-    "AEG": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "AEGON LTD.",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "financial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000769218.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AEG",
-      "value_per_share_usd": null
-    },
-    "AEHL": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "Antelope Enterprise Holdings Ltd",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "telecom_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001470683.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AEHL",
-      "value_per_share_usd": null
-    },
-    "AEHR": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Missing or unusable SEC 10-K CFO, revenue or capital expenditure"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "AEHR TEST SYSTEMS",
-      "quality_score": 18,
       "scenario_approved": false,
       "sector": "industrial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001040470.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001903870.json",
       "status": "INCOMPLETE_HISTORY",
-      "ticker": "AEHR",
+      "ticker": "AFRI",
       "value_per_share_usd": null
     },
-    "AEI": {
+    "AFRM": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -144,16 +49,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "Alset Inc.",
-      "quality_score": 12,
+      "name": "Affirm Holdings, Inc.",
+      "quality_score": 70,
       "scenario_approved": false,
       "sector": "financial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001750106.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001820953.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AEI",
+      "ticker": "AFRM",
       "value_per_share_usd": null
     },
-    "AEIB": {
+    "AFYA": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -163,16 +68,73 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "AEI CapForce II Investment Corp",
+      "name": "Afya Ltd",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "unclassified",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001771007.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AFYA",
+      "value_per_share_usd": null
+    },
+    "AG": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "FIRST MAJESTIC SILVER CORP",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "unclassified",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001308648.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AG",
+      "value_per_share_usd": null
+    },
+    "AGBK": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "AGI Inc",
       "quality_score": null,
       "scenario_approved": false,
       "sector": "financial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001875655.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002081206.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AEIB",
+      "ticker": "AGBK",
       "value_per_share_usd": null
     },
-    "AEIS": {
+    "AGCC": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "Agencia Comercial Spirits Ltd.",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "distribution_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002060016.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGCC",
+      "value_per_share_usd": null
+    },
+    "AGCO": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": "2025-12-31",
@@ -184,145 +146,69 @@
       ],
       "market_gap_pct": null,
       "model": {
-        "cash_base_usd": 76187000.0,
+        "cash_base_usd": 320100000.0,
         "denominator_certified": false,
         "denominator_source": "SEC quarterly EPS weighted shares, NOT current shares",
         "economic_owner_proxy_5y_usd": [
-          111428000.0,
-          124702000.0,
-          147900000.0,
-          74000000.0,
-          125900000.0
+          390400000.0,
+          449900000.0,
+          585000000.0,
+          296600000.0,
+          740200000.0
         ],
         "fcf_raw_5y_usd": [
-          111428000.0,
-          124702000.0,
-          147900000.0,
-          74000000.0,
-          125900000.0
+          390400000.0,
+          449900000.0,
+          585000000.0,
+          296600000.0,
+          740200000.0
         ],
         "method": "10-year indicative equity cash proxy DCF; not certified FCFE",
         "model_family": "industrial",
         "per_share_sensitivity": {
-          "base": 17.91,
-          "bear": 12.69,
-          "bull": 22.56
+          "base": 36.64,
+          "bear": 26.47,
+          "bull": 45.78
         },
-        "provisional_share_count": 42300000.0,
-        "revenue_cagr_5y_pct": 5.43,
+        "provisional_share_count": 69500000.0,
+        "revenue_cagr_5y_pct": -2.46,
         "scenarios": {
           "base": {
-            "aggregate_usd": 757747735.55,
-            "analyst_growth_1_5_pct": 2.99,
-            "analyst_growth_6_10_pct": 1.34,
+            "aggregate_usd": 2546355137.76,
+            "analyst_growth_1_5_pct": -1.35,
+            "analyst_growth_6_10_pct": -0.61,
             "analyst_required_return_pct": 12.5,
             "analyst_terminal_pct": 2.0,
-            "terminal_weight_pct": 37.25
+            "terminal_weight_pct": 34.07
           },
           "bear": {
-            "aggregate_usd": 536861546.68,
-            "analyst_growth_1_5_pct": -1.01,
-            "analyst_growth_6_10_pct": -0.46,
+            "aggregate_usd": 1839593849.24,
+            "analyst_growth_1_5_pct": -5.35,
+            "analyst_growth_6_10_pct": -2.0,
             "analyst_required_return_pct": 14.0,
             "analyst_terminal_pct": 1.5,
-            "terminal_weight_pct": 28.87
+            "terminal_weight_pct": 26.17
           },
           "bull": {
-            "aggregate_usd": 954497993.14,
-            "analyst_growth_1_5_pct": 4.99,
-            "analyst_growth_6_10_pct": 2.24,
+            "aggregate_usd": 3181648475.12,
+            "analyst_growth_1_5_pct": 0.65,
+            "analyst_growth_6_10_pct": 0.29,
             "analyst_required_return_pct": 11.5,
             "analyst_terminal_pct": 2.5,
-            "terminal_weight_pct": 43.62
+            "terminal_weight_pct": 40.43
           }
         }
       },
-      "name": "ADVANCED ENERGY INDUSTRIES INC",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "manufacturing_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927003.json",
-      "status": "INDICATIVE_RESEARCH",
-      "ticker": "AEIS",
-      "value_per_share_usd": 17.91
-    },
-    "AEM": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "AGNICO EAGLE MINES LTD",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002809.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AEM",
-      "value_per_share_usd": null
-    },
-    "AEMD": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Missing or unusable SEC 10-K CFO, revenue or capital expenditure"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "AETHLON MEDICAL INC",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "industrial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882291.json",
-      "status": "INCOMPLETE_HISTORY",
-      "ticker": "AEMD",
-      "value_per_share_usd": null
-    },
-    "AENT": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "ALLIANCE ENTERTAINMENT HOLDING CORP",
-      "quality_score": 25,
-      "scenario_approved": false,
-      "sector": "distribution_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001823584.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AENT",
-      "value_per_share_usd": null
-    },
-    "AEO": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "AMERICAN EAGLE OUTFITTERS INC",
+      "name": "AGCO CORP /DE",
       "quality_score": 62,
       "scenario_approved": false,
-      "sector": "distribution_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000919012.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AEO",
-      "value_per_share_usd": null
+      "sector": "manufacturing_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000880266.json",
+      "status": "INDICATIVE_RESEARCH",
+      "ticker": "AGCO",
+      "value_per_share_usd": 36.64
     },
-    "AEON": {
+    "AGEN": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -332,16 +218,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "AEON Biopharma, Inc.",
+      "name": "AGENUS INC",
       "quality_score": null,
       "scenario_approved": false,
       "sector": "pharma_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001837607.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001098972.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AEON",
+      "ticker": "AGEN",
       "value_per_share_usd": null
     },
-    "AEP": {
+    "AGI": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -351,16 +237,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "AMERICAN ELECTRIC POWER CO INC",
+      "name": "ALAMOS GOLD INC",
       "quality_score": null,
       "scenario_approved": false,
       "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004904.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001178819.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AEP",
+      "ticker": "AGI",
       "value_per_share_usd": null
     },
-    "AER": {
+    "AGIG": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -370,35 +256,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "AerCap Holdings N.V.",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "service_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378789.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AER",
-      "value_per_share_usd": null
-    },
-    "AERO": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "Grupo Aeromexico, S.A.B. de C.V.",
-      "quality_score": null,
+      "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+      "quality_score": 0,
       "scenario_approved": false,
       "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561861.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156041.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AERO",
+      "ticker": "AGIG",
       "value_per_share_usd": null
     },
-    "AERT": {
+    "AGIO": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -408,16 +275,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "Aeries Technology, Inc.",
-      "quality_score": 54,
+      "name": "AGIOS PHARMACEUTICALS, INC.",
+      "quality_score": 15,
       "scenario_approved": false,
-      "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001853044.json",
+      "sector": "pharma_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001439222.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AERT",
+      "ticker": "AGIO",
       "value_per_share_usd": null
     },
-    "AES": {
+    "AGKO": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -427,16 +294,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "AES CORP",
+      "name": "Aggreko Inc.",
       "quality_score": null,
       "scenario_approved": false,
       "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002134090.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AES",
+      "ticker": "AGKO",
       "value_per_share_usd": null
     },
-    "AESI": {
+    "AGL": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -446,35 +313,16 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "Atlas Energy Solutions Inc.",
-      "quality_score": 27,
+      "name": "agilon health, inc.",
+      "quality_score": 15,
       "scenario_approved": false,
       "sector": "unclassified",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001984060.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001831097.json",
       "status": "SPECIALIST_REVIEW",
-      "ticker": "AESI",
+      "ticker": "AGL",
       "value_per_share_usd": null
     },
-    "AESP": {
-      "approval": false,
-      "entry_price_usd": null,
-      "fiscal_year_end": null,
-      "inputs": {},
-      "issues": [
-        "Sector-specific valuation requires a validated model; no generic DCF"
-      ],
-      "market_gap_pct": null,
-      "model": null,
-      "name": "Aeon Acquisition I Corp.",
-      "quality_score": null,
-      "scenario_approved": false,
-      "sector": "financial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002082526.json",
-      "status": "SPECIALIST_REVIEW",
-      "ticker": "AESP",
-      "value_per_share_usd": null
-    },
-    "AETR": {
+    "AGLT": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
@@ -484,32 +332,184 @@
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "AETHERION TECHNOLOGIES INC.",
+      "name": "Agility Robotics, Inc.",
       "quality_score": null,
       "scenario_approved": false,
       "sector": "manufacturing_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001370416.json",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002074973.json",
       "status": "INCOMPLETE_HISTORY",
-      "ticker": "AETR",
+      "ticker": "AGLT",
       "value_per_share_usd": null
     },
-    "AEVA": {
+    "AGM": {
       "approval": false,
       "entry_price_usd": null,
       "fiscal_year_end": null,
       "inputs": {},
       "issues": [
-        "Missing or unusable SEC 10-K CFO, revenue or capital expenditure"
+        "Sector-specific valuation requires a validated model; no generic DCF"
       ],
       "market_gap_pct": null,
       "model": null,
-      "name": "Aeva Technologies, Inc.",
-      "quality_score": 15,
+      "name": "FEDERAL AGRICULTURAL MORTGAGE CORP",
+      "quality_score": null,
       "scenario_approved": false,
-      "sector": "industrial_specialist",
-      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001789029.json",
+      "sector": "financial_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000845877.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGM",
+      "value_per_share_usd": null
+    },
+    "AGMB": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "AgomAb Therapeutics NV",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "pharma_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002020932.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGMB",
+      "value_per_share_usd": null
+    },
+    "AGMH": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Five comparable fiscal years required for sector screen"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "AGM GROUP HOLDINGS, INC.",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "software_candidate",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001705402.json",
       "status": "INCOMPLETE_HISTORY",
-      "ticker": "AEVA",
+      "ticker": "AGMH",
+      "value_per_share_usd": null
+    },
+    "AGNC": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "AGNC Investment Corp.",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "financial_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001423689.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGNC",
+      "value_per_share_usd": null
+    },
+    "AGNT": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "AGNT, Inc.",
+      "quality_score": 50,
+      "scenario_approved": false,
+      "sector": "financial_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001495932.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGNT",
+      "value_per_share_usd": null
+    },
+    "AGO": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "ASSURED GUARANTY LTD",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "financial_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001273813.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGO",
+      "value_per_share_usd": null
+    },
+    "AGPU": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "AXE COMPUTE INC.",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "financial_specialist",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001446159.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGPU",
+      "value_per_share_usd": null
+    },
+    "AGRO": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "Adecoagro S.A.",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "unclassified",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001499505.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGRO",
+      "value_per_share_usd": null
+    },
+    "AGRZ": {
+      "approval": false,
+      "entry_price_usd": null,
+      "fiscal_year_end": null,
+      "inputs": {},
+      "issues": [
+        "Sector-specific valuation requires a validated model; no generic DCF"
+      ],
+      "market_gap_pct": null,
+      "model": null,
+      "name": "Agroz Inc.",
+      "quality_score": null,
+      "scenario_approved": false,
+      "sector": "unclassified",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002009233.json",
+      "status": "SPECIALIST_REVIEW",
+      "ticker": "AGRZ",
       "value_per_share_usd": null
     }
   },

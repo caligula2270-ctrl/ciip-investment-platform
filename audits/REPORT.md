@@ -1,6 +1,6 @@
 # CIIP | Auditoría fundamental focalizada
 
-Generado: 2026-10-29T08:27:18.507268+00:00 · SEC: 2026-10-29T08:26:51.640362+00:00
+Generado: 2026-11-28T16:57:17.231105+00:00 · SEC: 2026-11-28T16:56:06.203168+00:00
 
 **Alcance:** trabajo de investigación, no auditoría independiente. Los datos trimestrales y anuales no se mezclan, ni se emiten precios objetivo verificados.
 
@@ -38,7 +38,7 @@ Margen operativo 36.63% y SBC 1,942.00 M USD.
 ## MA | Mastercard Incorporated
 Negocio: Global payments network and value-added services. Modelo: payments_income_capped_cashflow (aggregate_research_only).
 Presentación revisada: [https://www.sec.gov/Archives/edgar/data/1141391/000114139126000083/ma-20260630.htm](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000083/ma-20260630.htm)
-Estado de presentación SEC: latest_filing_metadata_matches.
+Estado de presentación SEC: newer_or_different_filing_needs_review.
 
 Último FY 2025-12-31: ingresos 32,791.00 M USD; CFO 17,648.00 M USD; CAPEX 489.00 M USD; FCF simple 17,159.00 M USD.
 Margen operativo 57.63% y SBC 597.00 M USD.
@@ -57,6 +57,7 @@ Margen operativo 57.63% y SBC 597.00 M USD.
 
 **Capital y dilución:** el recuento actual plenamente diluido no se ha verificado ni conciliado con todas las notas; sin valoración por acción.
 **Pendientes:**
+- Presentación SEC actual distinta de la nota examinada
 - Sin conciliación siquiera provisional de acciones
 - Notas de capital no permiten confirmar acciones plenamente diluidas actuales
 - DCF industrial bloqueado por sector
@@ -69,8 +70,8 @@ Margen operativo 57.63% y SBC 597.00 M USD.
 
 ## MSFT | Microsoft Corporation
 Negocio: Cloud / enterprise software / AI datacenters. Modelo: capital_heavy_peak_capex_stress (review_required).
-Presentación revisada: [https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm)
-Estado de presentación SEC: newer_or_different_filing_needs_review.
+Presentación revisada: [https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm)
+Estado de presentación SEC: latest_filing_metadata_matches.
 
 Último FY 2026-06-30: ingresos 331,839.00 M USD; CFO 182,935.00 M USD; CAPEX 115,948.00 M USD; FCF simple 66,987.00 M USD.
 Margen operativo 46.78% y SBC 12,405.00 M USD.
@@ -81,6 +82,8 @@ Margen operativo 46.78% y SBC 12,405.00 M USD.
 - AI infrastructure / reinvestment: FY2026 CFO $182.935bn; additions to property/equipment $115.948bn; management expects continued investment in datacenters, cloud and AI infrastructure — CFO-CAPEX ~$66.987bn; cash demand and finance leases require long-run maintenance/growth breakdown ([fuente oficial](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm), MD&A Cash Flows and Other Planned Uses of Capital).
 - Employee equity awards: FY2026 SBC expense $12.405bn, 78m nonvested stock awards at 2026-06-30, $24.8bn unrecognized award expense — Expense and issuance/re-purchases need reconciliation; unvested awards are NOT simply additive one-for-one to all share classes ([fuente oficial](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm), Note 17 — Employee Stock and Savings Plans).
 - Capital allocation: Cash, equivalents and short-term investments $76.843bn at 2026-06-30; significant datacenter leases and capacity investment — Do not add all cash to shareholder DCF or assume lease-financed servers already included in cash CAPEX ([fuente oficial](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm), Liquidity and Capital Resources / debt and leases notes).
+- FY2027 Q1 interim cash, capital additions and dilution: Q1 Sep 2026 CFO $58,000m, cash CAPEX $39,367m, SBC $3,134m; 7,426,194,552 basic shares Oct 22, 2026; Q1 weighted average diluted 7,446m — New interim source confirms current capital and ongoing AI investment but cannot be annualized as recurring cash. Retain FY2026 normalized baseline pending operating reinvestment forecast. ([fuente oficial](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), FY2027 Q1 cash flows; Note 2 EPS; Note 6 property and equipment; Note 12 leases; Note 14 equity).
+- New datacenter lease commitments: New datacenter leases not commenced approximately $364.6bn subject to conditions; total finance lease liabilities $70.973bn — FY2026-based owner cash excludes substantial future leases; explicitly stress near-term cash reinvestment and renewals. ([fuente oficial](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), Note 12 Leases, September 30 2026).
 
 **Valoración agregada ilustrativa:**
 - conservador: 153.01 miles de millones USD; terminal 27.63%.
@@ -89,7 +92,6 @@ Margen operativo 46.78% y SBC 12,405.00 M USD.
 
 **Capital y dilución:** el recuento actual plenamente diluido no se ha verificado ni conciliado con todas las notas; sin valoración por acción.
 **Pendientes:**
-- Presentación SEC actual distinta de la nota examinada
 - Notas de capital no permiten confirmar acciones plenamente diluidas actuales
 
 **Revisión documental adicional:**
@@ -127,12 +129,12 @@ Margen operativo 34.06% y SBC 419.00 M USD.
 - inventory cycle and split between GAAP and adjusted FCF
 
 ## V | Visa Inc.
-Negocio: Global payments network. Modelo: payments_income_capped_cashflow (aggregate_research_only).
+Negocio: Global payments network. Modelo: payments_income_capped_cashflow (insufficient).
 Presentación revisada: [https://www.sec.gov/Archives/edgar/data/1403161/000140316126000104/v-20260630.htm](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000104/v-20260630.htm)
-Estado de presentación SEC: latest_filing_metadata_matches.
+Estado de presentación SEC: newer_or_different_filing_needs_review.
 
-Último FY 2025-09-30: ingresos 40,000.00 M USD; CFO 23,059.00 M USD; CAPEX 1,482.00 M USD; FCF simple 21,577.00 M USD.
-Margen operativo 59.98% y SBC 897.00 M USD.
+Último FY 2026-09-30: ingresos 45,903.00 M USD; CFO 23,728.00 M USD; CAPEX — M USD; FCF simple — M USD.
+Margen operativo 61.24% y SBC 928.00 M USD.
 
 **Datos declarados de periodo reciente (no anualizar automáticamente):** period: 9M FY2026, revenue_musd: 33764, net_income_musd: 17502, cfo_musd: 16342, property_equipment_technology_musd: 1178, reported_cfo_less_property_technology_musd: 15164, repurchases_musd: 16430, us_litigation_escrow_end_musd: 888.
 
@@ -142,16 +144,16 @@ Margen operativo 59.98% y SBC 897.00 M USD.
 - FY2026 upcoming: Fiscal Q4/full-year 2026 scheduled for 2026-10-27 after market close — Never mark FY2026 audited/available on 2026-10-24 ([fuente oficial](https://visa.gcs-web.com/news-releases/news-release-details/visa-announce-fiscal-fourth-quarter-and-full-year-2026-financial), Official release schedule).
 
 **Valoración agregada ilustrativa:**
-- conservador: 163.69 miles de millones USD; terminal 31.98%.
-- base: 251.38 miles de millones USD; terminal 42.65%.
-- optimista: 312.06 miles de millones USD; terminal 47.72%.
+Sin valoración calculable: insuficiencia de datos o controles sectoriales.
 
 **Capital y dilución:** el recuento actual plenamente diluido no se ha verificado ni conciliado con todas las notas; sin valoración por acción.
 **Pendientes:**
+- Presentación SEC actual distinta de la nota examinada
 - Sin conciliación siquiera provisional de acciones
 - Notas de capital no permiten confirmar acciones plenamente diluidas actuales
 - DCF industrial bloqueado por sector
 - CFO, CAPEX o capital circulante requieren normalización/revisión
+- Modelo sectorial sin flujos comparables suficientes
 
 **Revisión documental adicional:**
 - Class B conversion rights and litigation escrow

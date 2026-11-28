@@ -1,200 +1,200 @@
 {
   "candidates": [
     {
-      "cik": "0001574232",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "Addex Therapeutics Ltd.",
-      "seed_reason": "rotation",
-      "ticker": "ADXN"
-    },
-    {
-      "cik": "0002048519",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "Aebi Schmidt Holding AG",
-      "seed_reason": "rotation",
-      "ticker": "AEBI"
-    },
-    {
-      "cik": "0001519469",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "ANFIELD ENERGY INC.",
-      "seed_reason": "rotation",
-      "ticker": "AEC"
-    },
-    {
-      "cik": "0001002910",
-      "exchange": "NYSE",
-      "historical_13f": null,
-      "name": "AMEREN CORP",
-      "seed_reason": "rotation",
-      "ticker": "AEE"
-    },
-    {
-      "cik": "0000769218",
-      "exchange": "NYSE",
-      "historical_13f": null,
-      "name": "AEGON LTD.",
-      "seed_reason": "rotation",
-      "ticker": "AEG"
-    },
-    {
-      "cik": "0001470683",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "Antelope Enterprise Holdings Ltd",
-      "seed_reason": "rotation",
-      "ticker": "AEHL"
-    },
-    {
-      "cik": "0001040470",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "AEHR TEST SYSTEMS",
-      "seed_reason": "rotation",
-      "ticker": "AEHR"
-    },
-    {
-      "cik": "0001750106",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "Alset Inc.",
-      "seed_reason": "rotation",
-      "ticker": "AEI"
-    },
-    {
-      "cik": "0001875655",
+      "cik": "0002087035",
       "exchange": "unverified",
       "historical_13f": null,
-      "name": "AEI CapForce II Investment Corp",
+      "name": "AfterNext Acquisition I Corp.",
       "seed_reason": "rotation",
-      "ticker": "AEIB"
+      "ticker": "AFNX"
     },
     {
-      "cik": "0000927003",
+      "cik": "0001903870",
       "exchange": "Nasdaq",
       "historical_13f": null,
-      "name": "ADVANCED ENERGY INDUSTRIES INC",
+      "name": "Forafric Global PLC",
       "seed_reason": "rotation",
-      "ticker": "AEIS"
+      "ticker": "AFRI"
     },
     {
-      "cik": "0000002809",
+      "cik": "0001820953",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "Affirm Holdings, Inc.",
+      "seed_reason": "rotation",
+      "ticker": "AFRM"
+    },
+    {
+      "cik": "0001771007",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "Afya Ltd",
+      "seed_reason": "rotation",
+      "ticker": "AFYA"
+    },
+    {
+      "cik": "0001308648",
       "exchange": "NYSE",
       "historical_13f": null,
-      "name": "AGNICO EAGLE MINES LTD",
+      "name": "FIRST MAJESTIC SILVER CORP",
       "seed_reason": "rotation",
-      "ticker": "AEM"
+      "ticker": "AG"
     },
     {
-      "cik": "0000882291",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "AETHLON MEDICAL INC",
-      "seed_reason": "rotation",
-      "ticker": "AEMD"
-    },
-    {
-      "cik": "0001823584",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "ALLIANCE ENTERTAINMENT HOLDING CORP",
-      "seed_reason": "rotation",
-      "ticker": "AENT"
-    },
-    {
-      "cik": "0000919012",
+      "cik": "0002081206",
       "exchange": "NYSE",
       "historical_13f": null,
-      "name": "AMERICAN EAGLE OUTFITTERS INC",
+      "name": "AGI Inc",
       "seed_reason": "rotation",
-      "ticker": "AEO"
+      "ticker": "AGBK"
     },
     {
-      "cik": "0001837607",
-      "exchange": "NYSE",
-      "historical_13f": null,
-      "name": "AEON Biopharma, Inc.",
-      "seed_reason": "rotation",
-      "ticker": "AEON"
-    },
-    {
-      "cik": "0000004904",
+      "cik": "0002060016",
       "exchange": "Nasdaq",
       "historical_13f": null,
-      "name": "AMERICAN ELECTRIC POWER CO INC",
+      "name": "Agencia Comercial Spirits Ltd.",
       "seed_reason": "rotation",
-      "ticker": "AEP"
+      "ticker": "AGCC"
     },
     {
-      "cik": "0001378789",
+      "cik": "0000880266",
       "exchange": "NYSE",
       "historical_13f": null,
-      "name": "AerCap Holdings N.V.",
+      "name": "AGCO CORP /DE",
       "seed_reason": "rotation",
-      "ticker": "AER"
+      "ticker": "AGCO"
     },
     {
-      "cik": "0001561861",
+      "cik": "0001098972",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "AGENUS INC",
+      "seed_reason": "rotation",
+      "ticker": "AGEN"
+    },
+    {
+      "cik": "0001178819",
       "exchange": "NYSE",
       "historical_13f": null,
-      "name": "Grupo Aeromexico, S.A.B. de C.V.",
+      "name": "ALAMOS GOLD INC",
       "seed_reason": "rotation",
-      "ticker": "AERO"
+      "ticker": "AGI"
     },
     {
-      "cik": "0001853044",
-      "exchange": "Nasdaq",
-      "historical_13f": null,
-      "name": "Aeries Technology, Inc.",
-      "seed_reason": "rotation",
-      "ticker": "AERT"
-    },
-    {
-      "cik": "0000874761",
+      "cik": "0001156041",
       "exchange": "NYSE",
       "historical_13f": null,
-      "name": "AES CORP",
+      "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
       "seed_reason": "rotation",
-      "ticker": "AES"
+      "ticker": "AGIG"
     },
     {
-      "cik": "0001984060",
+      "cik": "0001439222",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "AGIOS PHARMACEUTICALS, INC.",
+      "seed_reason": "rotation",
+      "ticker": "AGIO"
+    },
+    {
+      "cik": "0002134090",
+      "exchange": "unverified",
+      "historical_13f": null,
+      "name": "Aggreko Inc.",
+      "seed_reason": "rotation",
+      "ticker": "AGKO"
+    },
+    {
+      "cik": "0001831097",
       "exchange": "NYSE",
       "historical_13f": null,
-      "name": "Atlas Energy Solutions Inc.",
+      "name": "agilon health, inc.",
       "seed_reason": "rotation",
-      "ticker": "AESI"
+      "ticker": "AGL"
     },
     {
-      "cik": "0002082526",
+      "cik": "0002074973",
       "exchange": "Nasdaq",
       "historical_13f": null,
-      "name": "Aeon Acquisition I Corp.",
+      "name": "Agility Robotics, Inc.",
       "seed_reason": "rotation",
-      "ticker": "AESP"
+      "ticker": "AGLT"
     },
     {
-      "cik": "0001370416",
-      "exchange": "Nasdaq",
+      "cik": "0000845877",
+      "exchange": "NYSE",
       "historical_13f": null,
-      "name": "AETHERION TECHNOLOGIES INC.",
+      "name": "FEDERAL AGRICULTURAL MORTGAGE CORP",
       "seed_reason": "rotation",
-      "ticker": "AETR"
+      "ticker": "AGM"
     },
     {
-      "cik": "0001789029",
+      "cik": "0002020932",
       "exchange": "Nasdaq",
       "historical_13f": null,
-      "name": "Aeva Technologies, Inc.",
+      "name": "AgomAb Therapeutics NV",
       "seed_reason": "rotation",
-      "ticker": "AEVA"
+      "ticker": "AGMB"
+    },
+    {
+      "cik": "0001705402",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "AGM GROUP HOLDINGS, INC.",
+      "seed_reason": "rotation",
+      "ticker": "AGMH"
+    },
+    {
+      "cik": "0001423689",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "AGNC Investment Corp.",
+      "seed_reason": "rotation",
+      "ticker": "AGNC"
+    },
+    {
+      "cik": "0001495932",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "AGNT, Inc.",
+      "seed_reason": "rotation",
+      "ticker": "AGNT"
+    },
+    {
+      "cik": "0001273813",
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "name": "ASSURED GUARANTY LTD",
+      "seed_reason": "rotation",
+      "ticker": "AGO"
+    },
+    {
+      "cik": "0001446159",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "AXE COMPUTE INC.",
+      "seed_reason": "rotation",
+      "ticker": "AGPU"
+    },
+    {
+      "cik": "0001499505",
+      "exchange": "NYSE",
+      "historical_13f": null,
+      "name": "Adecoagro S.A.",
+      "seed_reason": "rotation",
+      "ticker": "AGRO"
+    },
+    {
+      "cik": "0002009233",
+      "exchange": "Nasdaq",
+      "historical_13f": null,
+      "name": "Agroz Inc.",
+      "seed_reason": "rotation",
+      "ticker": "AGRZ"
     }
   ],
-  "generated_on": "2026-10-29",
-  "listed_issuer_count": 5417,
+  "generated_on": "2026-11-28",
+  "listed_issuer_count": 5391,
   "no_universe_completeness_claim": true,
   "scan_budget": 24,
   "schema": "ciip-discovery-queue-v1",

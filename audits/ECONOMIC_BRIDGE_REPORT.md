@@ -1,12 +1,12 @@
 # CIIP Economic Bridge Review v2
 
-Date: 2026-10-29. Status: **ECONOMIC_BRIDGES_PARTIAL_FORECAST_NOT_SIGNED**.
+Date: 2026-11-28. Status: **ECONOMIC_BRIDGES_PARTIAL_FORECAST_NOT_SIGNED**.
 Legacy DCF assumptions and share-count estimates are NOT overwritten.
 
 | Ticker | Legacy base DCF $/share | Reported arithmetic | Unresolved economic dependencies | Portfolio use |
 |---|---:|---|---:|---|
 | ADBE | 265.78 | PASS | 3 | BLOCKED |
-| MSFT | 167.99 | PASS | 2 | BLOCKED |
+| MSFT | 168.07 | PASS | 2 | BLOCKED |
 | V | 210.64 | PASS | 2 | BLOCKED |
 | MA | 383.66 | PASS | 3 | BLOCKED |
 | TXN | 97.40 | PASS | 2 | BLOCKED |

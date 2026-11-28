@@ -139,20 +139,20 @@
         {
           "name": "DCF arithmetic conservador",
           "pass": true,
-          "computed": 74.4222,
-          "published": 74.42
+          "computed": 74.4557,
+          "published": 74.46
         },
         {
           "name": "DCF arithmetic base",
           "pass": true,
-          "computed": 167.9896,
-          "published": 167.99
+          "computed": 168.0652,
+          "published": 168.07
         },
         {
           "name": "DCF arithmetic optimista",
           "pass": true,
-          "computed": 389.8441,
-          "published": 389.84
+          "computed": 390.0196,
+          "published": 390.02
         },
         {
           "name": "Microsoft reported FY2026 CFO CAPEX",
@@ -174,15 +174,6 @@
           "impact": "High sensitivity to long-run economics",
           "required_fix": "Stress terminal spread and exit economics",
           "source": null
-        },
-        {
-          "ticker": "MSFT",
-          "severity": "P0",
-          "kind": "Missing forecast refresh",
-          "detail": "SEC filing changed since manual notes",
-          "impact": "Capital or operating base may be stale",
-          "required_fix": "Refresh original 10-Q/10-K notes",
-          "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
         },
         {
           "ticker": "MSFT",
@@ -214,12 +205,12 @@
       ],
       "sensitivity": {
         "status": "illustrative_audit_sensitivity_not_forecast",
-        "cash_80pct_usd": 134.39,
-        "cash_120pct_usd": 201.59,
-        "cost_of_equity_plus_2pp_usd": 129.09,
-        "cost_of_equity_minus_2pp_usd": 235.95,
-        "cost_of_equity_12pct_usd": 129.09,
-        "cost_of_equity_15pct_usd": 94.62,
+        "cash_80pct_usd": 134.45,
+        "cash_120pct_usd": 201.68,
+        "cost_of_equity_plus_2pp_usd": 129.15,
+        "cost_of_equity_minus_2pp_usd": 236.06,
+        "cost_of_equity_12pct_usd": 129.15,
+        "cost_of_equity_15pct_usd": 94.66,
         "caveat": "No changes to source scenario; sensitivity of the original cash baseline only. Does not incorporate operating-stage or accounting bridge changes."
       },
       "original_P0_remediations": [
@@ -235,9 +226,9 @@
           }
         }
       ],
-      "P0": 1,
+      "P0": 0,
       "P1": 4,
-      "base_model_value_usd": 167.99
+      "base_model_value_usd": 168.07
     },
     "V": {
       "ticker": "V",
@@ -272,21 +263,13 @@
         },
         {
           "name": "Visa 5Y issuer-filed CAPEX reconciled to source separate from SEC taxonomy",
-          "pass": true,
-          "five_years": true,
-          "FY2025_capex_m": 1482.0,
+          "pass": false,
+          "five_years": false,
+          "FY2025_capex_m": null,
           "bridge_status": "crosswalk_validated",
-          "filled_count": 5,
+          "filled_count": 4,
           "conflicts": [],
           "filled": [
-            {
-              "fy_end": "2021-09-30",
-              "metric": "capex",
-              "value": 705000000,
-              "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000081/v-20220930.htm",
-              "source_location": "FY2022 10-K cash flows (2021 comparative)",
-              "provenance": "manual_issuer_reported_cash_flow_tieout_not_xbrl"
-            },
             {
               "fy_end": "2022-09-30",
               "metric": "capex",
@@ -341,11 +324,29 @@
         },
         {
           "ticker": "V",
+          "severity": "P0",
+          "kind": "Missing forecast refresh",
+          "detail": "SEC filing changed since manual notes",
+          "impact": "Capital or operating base may be stale",
+          "required_fix": "Refresh original 10-Q/10-K notes",
+          "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/v-20250930.htm"
+        },
+        {
+          "ticker": "V",
           "severity": "P1",
           "kind": "Not comparable without bridge",
           "detail": "Current diluted shares assembled from dated basic outstanding and weighted-average EPS dilution",
           "impact": "Forward share count can depart from observed EPS weighted average",
           "required_fix": "Reconcile outstanding classes, options, RSUs, convertibles and subsequent events",
+          "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/v-20250930.htm"
+        },
+        {
+          "ticker": "V",
+          "severity": "P0",
+          "kind": "Not comparable without bridge",
+          "detail": "Visa FY2021–2025 reported investments not reconciled across original 10-K cash flow tables",
+          "impact": "Normalized FCF remains unreliable",
+          "required_fix": "Validate 10-K capex crosswalk and all five annual periods",
           "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/v-20250930.htm"
         },
         {
@@ -381,24 +382,16 @@
         {
           "id": "V-CAPEX",
           "name": "Visa 5Y issuer-filed CAPEX reconciled to source separate from SEC taxonomy",
-          "resolved": true,
+          "resolved": false,
           "check": {
             "name": "Visa 5Y issuer-filed CAPEX reconciled to source separate from SEC taxonomy",
-            "pass": true,
-            "five_years": true,
-            "FY2025_capex_m": 1482.0,
+            "pass": false,
+            "five_years": false,
+            "FY2025_capex_m": null,
             "bridge_status": "crosswalk_validated",
-            "filled_count": 5,
+            "filled_count": 4,
             "conflicts": [],
             "filled": [
-              {
-                "fy_end": "2021-09-30",
-                "metric": "capex",
-                "value": 705000000,
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000081/v-20220930.htm",
-                "source_location": "FY2022 10-K cash flows (2021 comparative)",
-                "provenance": "manual_issuer_reported_cash_flow_tieout_not_xbrl"
-              },
               {
                 "fy_end": "2022-09-30",
                 "metric": "capex",
@@ -447,7 +440,7 @@
           }
         }
       ],
-      "P0": 0,
+      "P0": 2,
       "P1": 4,
       "base_model_value_usd": 210.64
     },
@@ -506,6 +499,15 @@
         },
         {
           "ticker": "MA",
+          "severity": "P0",
+          "kind": "Missing forecast refresh",
+          "detail": "SEC filing changed since manual notes",
+          "impact": "Capital or operating base may be stale",
+          "required_fix": "Refresh original 10-Q/10-K notes",
+          "source": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/ma-20251231.htm"
+        },
+        {
+          "ticker": "MA",
           "severity": "P1",
           "kind": "Not comparable without bridge",
           "detail": "Current diluted shares assembled from dated basic outstanding and weighted-average EPS dilution",
@@ -560,7 +562,7 @@
           }
         }
       ],
-      "P0": 0,
+      "P0": 1,
       "P1": 4,
       "base_model_value_usd": 383.66
     },
@@ -679,13 +681,31 @@
   },
   "issue_log": [
     {
-      "ticker": "MSFT",
+      "ticker": "V",
       "severity": "P0",
       "kind": "Missing forecast refresh",
       "detail": "SEC filing changed since manual notes",
       "impact": "Capital or operating base may be stale",
       "required_fix": "Refresh original 10-Q/10-K notes",
-      "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+      "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/v-20250930.htm"
+    },
+    {
+      "ticker": "V",
+      "severity": "P0",
+      "kind": "Not comparable without bridge",
+      "detail": "Visa FY2021–2025 reported investments not reconciled across original 10-K cash flow tables",
+      "impact": "Normalized FCF remains unreliable",
+      "required_fix": "Validate 10-K capex crosswalk and all five annual periods",
+      "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/v-20250930.htm"
+    },
+    {
+      "ticker": "MA",
+      "severity": "P0",
+      "kind": "Missing forecast refresh",
+      "detail": "SEC filing changed since manual notes",
+      "impact": "Capital or operating base may be stale",
+      "required_fix": "Refresh original 10-Q/10-K notes",
+      "source": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/ma-20251231.htm"
     },
     {
       "ticker": "ADBE",
@@ -869,7 +889,7 @@
     }
   ],
   "original_P0_total": 6,
-  "original_P0_corrected": 6,
-  "new_material_issues": 1,
+  "original_P0_corrected": 5,
+  "new_material_issues": 3,
   "method": "Independent recomputation and reported-cash check; does not approve forecast cash, future equity claims or stock prices"
 }
