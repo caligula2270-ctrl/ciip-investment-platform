@@ -141,6 +141,31 @@ def prepare(today,listing_doc,master,state,base_tickers=(),limit=MAX_PER_RUN):
     listings=normalize_listing(listing_doc)
     if not listings:raise ValueError("SEC mapping empty; preserving previous scan")
     mentions=historical_13f_mentions(master)
+    # Official filings can contribute dated candidate leads, but a 13F does
+    # not establish a manager's present-day holdings or a purchase signal.
+    official=read(DIR/"holdings13f.json",{})
+    for event in official.get("events",[]):
+        ticker=str(event.get("ticker") or "").upper()
+        source=event.get("source_url")
+        try:
+            age=(today-dt.date.fromisoformat(event["report_date"])).days
+        except (ValueError,TypeError,KeyError):
+            continue
+        if not TICKER_RE.fullmatch(ticker) or not source or not 0<=age<=160:
+            continue
+        prior=mentions.setdefault(ticker,{"manager_count_historical":0,
+            "latest_reported_holdings_date":event["report_date"],
+            "reference_urls":[],"status":"official_13f_dated_not_current"})
+        prior.setdefault("official_managers",[])
+        manager=event.get("manager")
+        if manager and manager not in prior["official_managers"]:
+            prior["official_managers"].append(manager)
+        prior["manager_count_historical"]=max(prior.get("manager_count_historical",0),
+                                                   len(prior["official_managers"]))
+        prior["latest_reported_holdings_date"]=max(
+            prior["latest_reported_holdings_date"],event["report_date"])
+        if source not in prior["reference_urls"] and len(prior["reference_urls"])<4:
+            prior["reference_urls"].append(source)
     selected,cursor=choose_queue(listings,mentions,state,today,base_tickers,limit)
     result={"schema":"ciip-discovery-queue-v1","generated_on":today.isoformat(),
             "source":"https://www.sec.gov/files/company_tickers_exchange.json",
