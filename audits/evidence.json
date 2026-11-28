@@ -1,6 +1,6 @@
 {
   "schema": "ciip-official-equity-audit-evidence-v1",
-  "review_as_of": "2026-10-24",
+  "review_as_of": "2026-11-28",
   "review_standard": "Focused cross-check of latest official 10-K/10-Q and selected notes; not an independent audit, no complete financial footnote reconciliation or verified target price",
   "monitoring_policy": "Rebuild from newest SEC XBRL on every scheduled run. If a new filing is published after a reviewed report, flag source as superseded and block 'current' claims until reviewed. Never silently inherit a review conclusion.",
   "universe": [
@@ -15,12 +15,10 @@
       "company": "Microsoft Corporation",
       "sector": "Cloud / enterprise software / AI datacenters",
       "annual": "2026-06-30",
-      "interim": null,
-      "latest_form": "10-K",
+      "interim": "2026-09-30",
+      "latest_form": "10-Q",
       "annual_source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
-      "interim_source": null,
-      "next_report_announced": "2026-10-28",
-      "next_report_source": "https://news.microsoft.com/source/2026/10/07/microsoft-announces-quarterly-earnings-release-date-69/",
+      "interim_source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
       "reported_snapshot": {
         "period": "FY2026",
         "revenue_musd": 331839,
@@ -34,10 +32,11 @@
       "equity_snapshot": {
         "status": "weighted_average_not_current_fully_diluted",
         "diluted_weighted_average_mshares": 7453,
-        "current_basic_outstanding": null,
-        "current_basic_as_of": null,
+        "current_basic_outstanding": 7426194552,
+        "current_basic_as_of": "2026-10-22",
         "unvested_stock_awards_mshares": 78,
-        "unrecognized_sbc_musd": 24800
+        "unrecognized_sbc_musd": 24800,
+        "quarter_diluted_weighted_mshares": 7446
       },
       "evidence": [
         {
@@ -60,6 +59,20 @@
           "location": "Liquidity and Capital Resources / debt and leases notes",
           "fact": "Cash, equivalents and short-term investments $76.843bn at 2026-06-30; significant datacenter leases and capacity investment",
           "impact": "Do not add all cash to shareholder DCF or assume lease-financed servers already included in cash CAPEX"
+        },
+        {
+          "topic": "FY2027 Q1 interim cash, capital additions and dilution",
+          "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+          "location": "FY2027 Q1 cash flows; Note 2 EPS; Note 6 property and equipment; Note 12 leases; Note 14 equity",
+          "fact": "Q1 Sep 2026 CFO $58,000m, cash CAPEX $39,367m, SBC $3,134m; 7,426,194,552 basic shares Oct 22, 2026; Q1 weighted average diluted 7,446m",
+          "impact": "New interim source confirms current capital and ongoing AI investment but cannot be annualized as recurring cash. Retain FY2026 normalized baseline pending operating reinvestment forecast."
+        },
+        {
+          "topic": "New datacenter lease commitments",
+          "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+          "location": "Note 12 Leases, September 30 2026",
+          "fact": "New datacenter leases not commenced approximately $364.6bn subject to conditions; total finance lease liabilities $70.973bn",
+          "impact": "FY2026-based owner cash excludes substantial future leases; explicitly stress near-term cash reinvestment and renewals."
         }
       ],
       "business_quality": "Very high reported profit and cash generation; Azure and AI demand support a strong franchise, subject to infrastructure economics and competition",
@@ -69,7 +82,8 @@
         "Antitrust/enterprise customer concentration, cloud competition",
         "Equity compensation and repurchases"
       ],
-      "evidence_limit": "No FY2027 Q1 results were yet due as of review date; management announcement for 28 Oct is future, not current actuals."
+      "evidence_limit": "As of Nov 28 2026, FY2027 Q1 10-Q dated Oct 28 has been reviewed for cash flow, equity and leases; the DCF uses FY2026 normalized cash rather than unsupported annualization of 2027 Q1.",
+      "reviewed_as_of": "2026-11-28"
     },
     "ADBE": {
       "company": "Adobe Inc.",
