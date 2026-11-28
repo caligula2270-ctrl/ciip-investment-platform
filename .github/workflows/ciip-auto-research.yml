@@ -1,0 +1,62 @@
+name: CIIP - Investigacion universal independiente
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 10 * * 1-5'
+  push:
+    paths:
+      - 'scripts/automatic_research.py'
+      - 'scripts/research_alerts.py'
+      - 'scripts/test_auto_research_pipeline.py'
+      - '.github/workflows/ciip-auto-research.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ciip-independent-research
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate research gates, 13F and alert integrity
+        run: |
+          python -m py_compile scripts/automatic_research.py scripts/research_alerts.py
+          PYTHONPATH=scripts python -m unittest discover -s scripts -p 'test_auto_research_pipeline.py' -v
+      - name: Produce company research independent of five legacy DCF audits
+        run: |
+          python scripts/automatic_research.py
+          python scripts/research_alerts.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("discovery/research.json").read_text())
+          a=json.loads(Path("discovery/alerts.json").read_text())
+          assert r["schema"]=="ciip-auto-research-v1"
+          assert not any(x["approval"] or x["scenario_approved"] for x in r["companies"].values())
+          assert not any(x.get("action")!="RESEARCH_NOT_TRADE" for x in a["alerts"])
+          PY
+      - name: Publish preliminary research and source alerts
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp discovery/research.json /tmp/ciip-auto-research.json
+          cp discovery/alerts.json /tmp/ciip-auto-alerts.json
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p discovery
+            cp /tmp/ciip-auto-research.json discovery/research.json
+            cp /tmp/ciip-auto-alerts.json discovery/alerts.json
+            git add discovery/research.json discovery/alerts.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "data: publish independent company research and signals"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((2 * attempt))
+          done
+          exit 1
