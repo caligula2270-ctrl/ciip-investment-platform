@@ -80,6 +80,16 @@ class TestModelAudit(unittest.TestCase):
         d["inputs"]["companies"]["MSFT"]["scenarios"]["base"]["owner_cf1_m"]=90000
         r=build(d,dt.date(2026,10,25))
         self.assertGreater(r["issuers"]["MSFT"]["P0"],0)
+    def test_latest_microsoft_quarter_is_in_evidence_without_annualizing(self):
+        d=self.fixture()
+        ref=d["audits"]["companies"]["MSFT"]
+        self.assertIn("msft-20260930.htm",ref["reference_filing"])
+        self.assertEqual(ref["filing_status"],"latest_filing_metadata_matches")
+        m=d["inputs"]["companies"]["MSFT"]
+        self.assertEqual(m["denominator"]["anchor_date"],"2026-10-22")
+        self.assertAlmostEqual(m["denominator"]["central_m"],7446.194552,places=5)
+        # New quarterly results update source coverage, not FY2026 baseline.
+        self.assertEqual(m["scenarios"]["base"]["owner_cf1_m"],51481)
     def test_scope_locked(self):
         d=self.fixture()
         d["inputs"]["companies"]["NEW"]={}
