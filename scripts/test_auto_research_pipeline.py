@@ -39,7 +39,7 @@ class AutomaticResearchTests(unittest.TestCase):
     self.assertFalse(any(c["intrinsic_value_approved"] for c in s["candidates"]))
  def test_13f_xml_namespace_and_no_false_current_claim(self):
     xml=b'<informationTable xmlns="http://www.sec.gov/edgar/document/thirteenf/informationtable"><infoTable><nameOfIssuer>ALPHA CORP</nameOfIssuer><cusip>000000001</cusip><value>200</value><shrsOrPrnAmt><sshPrnamt>3</sshPrnamt></shrsOrPrnAmt></infoTable></informationTable>'
-    self.assertEqual(parse_table(xml)[0]["reported_value_usd_thousands"],200)
+    self.assertEqual(parse_table(xml)[0]["reported_value_raw"],200)
     filing={"report_date":"2026-09-30","filed_date":"2026-11-14","source_url":"https://www.sec.gov/file","status":"parsed","holdings":parse_table(xml)}
     m={"manager":"Demo","status":"parsed","filings":[filing]}
     x=holdings_build([m],{"TEST":{"entity_name":"ALPHA CORP"}},D)
