@@ -1,6 +1,6 @@
 # CIIP | Auditoría fundamental focalizada
 
-Generado: 2026-11-28T16:57:17.231105+00:00 · SEC: 2026-11-28T16:56:06.203168+00:00
+Generado: 2026-11-28T16:58:23.699406+00:00 · SEC: 2026-11-28T16:57:33.839860+00:00
 
 **Alcance:** trabajo de investigación, no auditoría independiente. Los datos trimestrales y anuales no se mezclan, ni se emiten precios objetivo verificados.
 

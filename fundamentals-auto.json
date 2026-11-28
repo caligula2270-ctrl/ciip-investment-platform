@@ -1,7 +1,7 @@
 {
   "schema": "ciip-fundamentals-v1",
   "source": "SEC EDGAR companyfacts (US GAAP)",
-  "generated_at": "2026-11-28T16:56:06.203168+00:00",
+  "generated_at": "2026-11-28T16:57:33.839860+00:00",
   "companies": {
     "MSFT": {
       "cik": "0000789019",
