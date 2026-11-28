@@ -8,7 +8,7 @@
       "exchangeName": "NMS",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 491.720001,
+        "price": 492.850006,
         "date": "2026-11-27",
         "currency": "USD",
         "name": "Microsoft Corporation",
@@ -17,7 +17,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "indicative_research_only",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -149,7 +149,7 @@
       "exchangeName": "NMS",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 273.579895,
+        "price": 274.959991,
         "date": "2026-11-27",
         "currency": "USD",
         "name": "Alphabet Inc.",
@@ -158,7 +158,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "indicative_research_only",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -290,7 +290,7 @@
       "exchangeName": "NYQ",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 431.26001,
+        "price": 429.559998,
         "date": "2026-11-27",
         "currency": "USD",
         "name": "Visa Inc.",
@@ -299,7 +299,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/V/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "insufficient_cash_data",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -324,7 +324,7 @@
       "exchangeName": "NYQ",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 668.335022,
+        "price": 666.960022,
         "date": "2026-11-27",
         "currency": "USD",
         "name": "Mastercard Incorporated",
@@ -333,7 +333,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/MA/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "indicative_research_only",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -474,7 +474,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/SAP.DE/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -501,7 +501,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/SAN.MC/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -519,8 +519,8 @@
       "exchangeName": "JPX",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 3377.0,
-        "date": "2026-11-26",
+        "price": 3384.0,
+        "date": "2026-11-27",
         "currency": "JPY",
         "name": "Toyota Motor Corporation",
         "instrumentType": "EQUITY",
@@ -528,7 +528,345 @@
         "sourceUrl": "https://finance.yahoo.com/quote/7203.T/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-11-27T17:38:28.724442+00:00",
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "ASML.AS": {
+      "ticker": "ASML.AS",
+      "name": "ASML Holding N.V.",
+      "currency": "EUR",
+      "exchangeName": "AMS",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 1198.0,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "ASML Holding N.V.",
+        "instrumentType": "EQUITY",
+        "exchangeName": "AMS",
+        "sourceUrl": "https://finance.yahoo.com/quote/ASML.AS/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "MC.PA": {
+      "ticker": "MC.PA",
+      "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+      "currency": "EUR",
+      "exchangeName": "PAR",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 400.950012,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+        "instrumentType": "EQUITY",
+        "exchangeName": "PAR",
+        "sourceUrl": "https://finance.yahoo.com/quote/MC.PA/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "OR.PA": {
+      "ticker": "OR.PA",
+      "name": "L'Oréal S.A.",
+      "currency": "EUR",
+      "exchangeName": "PAR",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 443.799988,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "L'Oréal S.A.",
+        "instrumentType": "EQUITY",
+        "exchangeName": "PAR",
+        "sourceUrl": "https://finance.yahoo.com/quote/OR.PA/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "AIR.PA": {
+      "ticker": "AIR.PA",
+      "name": "Airbus SE",
+      "currency": "EUR",
+      "exchangeName": "PAR",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 195.720001,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "Airbus SE",
+        "instrumentType": "EQUITY",
+        "exchangeName": "PAR",
+        "sourceUrl": "https://finance.yahoo.com/quote/AIR.PA/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "ITX.MC": {
+      "ticker": "ITX.MC",
+      "name": "Industria de Diseño Textil, S.A.",
+      "currency": "EUR",
+      "exchangeName": "MCE",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 58.639999,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "Industria de Diseño Textil, S.A.",
+        "instrumentType": "EQUITY",
+        "exchangeName": "MCE",
+        "sourceUrl": "https://finance.yahoo.com/quote/ITX.MC/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "IBE.MC": {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola, S.A.",
+      "currency": "EUR",
+      "exchangeName": "MCE",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 23.209999,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "Iberdrola, S.A.",
+        "instrumentType": "EQUITY",
+        "exchangeName": "MCE",
+        "sourceUrl": "https://finance.yahoo.com/quote/IBE.MC/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "BBVA.MC": {
+      "ticker": "BBVA.MC",
+      "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
+      "currency": "EUR",
+      "exchangeName": "MCE",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 22.25,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
+        "instrumentType": "EQUITY",
+        "exchangeName": "MCE",
+        "sourceUrl": "https://finance.yahoo.com/quote/BBVA.MC/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "RMS.PA": {
+      "ticker": "RMS.PA",
+      "name": "Hermès International Société en commandite par actions",
+      "currency": "EUR",
+      "exchangeName": "PAR",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 1283.5,
+        "date": "2026-11-27",
+        "currency": "EUR",
+        "name": "Hermès International Société en commandite par actions",
+        "instrumentType": "EQUITY",
+        "exchangeName": "PAR",
+        "sourceUrl": "https://finance.yahoo.com/quote/RMS.PA/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "NOVO-B.CO": {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk A/S",
+      "currency": "DKK",
+      "exchangeName": "CPH",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 280.600006,
+        "date": "2026-11-27",
+        "currency": "DKK",
+        "name": "Novo Nordisk A/S",
+        "instrumentType": "EQUITY",
+        "exchangeName": "CPH",
+        "sourceUrl": "https://finance.yahoo.com/quote/NOVO-B.CO/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "NESN.SW": {
+      "ticker": "NESN.SW",
+      "name": "Nestlé S.A.",
+      "currency": "CHF",
+      "exchangeName": "EBS",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 87.339996,
+        "date": "2026-11-27",
+        "currency": "CHF",
+        "name": "Nestlé S.A.",
+        "instrumentType": "EQUITY",
+        "exchangeName": "EBS",
+        "sourceUrl": "https://finance.yahoo.com/quote/NESN.SW/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "ROG.SW": {
+      "ticker": "ROG.SW",
+      "name": "Roche Holding AG",
+      "researchStatus": "market_provider_unavailable",
+      "sourceType": "no_current_quote",
+      "quote": null,
+      "valuation": null,
+      "financials": [],
+      "purchaseApproved": false,
+      "issues": [
+        "Market identity/quote not confirmed: HTTP Error 404: Not Found"
+      ],
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00"
+    },
+    "AZN.L": {
+      "ticker": "AZN.L",
+      "name": "AstraZeneca PLC",
+      "currency": "GBp",
+      "exchangeName": "LSE",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 13964.0,
+        "date": "2026-11-27",
+        "currency": "GBp",
+        "name": "AstraZeneca PLC",
+        "instrumentType": "EQUITY",
+        "exchangeName": "LSE",
+        "sourceUrl": "https://finance.yahoo.com/quote/AZN.L/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
+      "researchStatus": "quote_only",
+      "fundamentalSource": null,
+      "sourceType": "market_quote_only",
+      "financials": [],
+      "valuation": null,
+      "purchaseApproved": false,
+      "issues": [
+        "No hay datos XBRL US-GAAP conciliados; IFRS/regulador local pendiente"
+      ]
+    },
+    "REL.L": {
+      "ticker": "REL.L",
+      "name": "RELX PLC",
+      "currency": "GBp",
+      "exchangeName": "LSE",
+      "instrumentType": "EQUITY",
+      "quote": {
+        "price": 3100.0,
+        "date": "2026-11-27",
+        "currency": "GBp",
+        "name": "RELX PLC",
+        "instrumentType": "EQUITY",
+        "exchangeName": "LSE",
+        "sourceUrl": "https://finance.yahoo.com/quote/REL.L/history/",
+        "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
+      },
+      "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -541,7 +879,7 @@
     }
   },
   "purchasesEnabled": false,
-  "generatedAt": "2026-11-27T17:38:28.724442+00:00",
-  "count": 7,
+  "generatedAt": "2026-11-28T16:55:17.038105+00:00",
+  "count": 20,
   "methodology": "Official SEC US-GAAP when provided; global equities with no standardized official filings remain quote-only"
 }

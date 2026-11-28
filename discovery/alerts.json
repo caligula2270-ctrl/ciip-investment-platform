@@ -1,0 +1,11 @@
+{
+  "schema": "ciip-research-alerts-v1",
+  "as_of": "2026-11-28",
+  "status": "RESEARCH_NOT_TRADING",
+  "threshold_pct": 25,
+  "delivery": "in_app_json_only",
+  "notifications_delivered": false,
+  "count": 0,
+  "alerts": [],
+  "warning": "No automatic purchase approvals; quoted values and DCF assumptions require independent verification."
+}
