@@ -5,7 +5,7 @@
   "threshold_pct": 25,
   "delivery": "in_app_json_only",
   "notifications_delivered": false,
-  "count": 6,
+  "count": 7,
   "alerts": [
     {
       "ticker": "AEVA",
@@ -72,6 +72,14 @@
       "action": "RESEARCH_NOT_TRADE",
       "confidence": "HISTORICAL_FILINGS",
       "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    },
+    {
+      "ticker": "AEIS",
+      "type": "NEW_RESEARCH_DOSSIER",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "SCREEN_ONLY",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927003.json",
+      "warning": "Issuer financial research ready for independent notes review; no market price comparison."
     }
   ],
   "warning": "No automatic purchase approvals; quoted values and DCF assumptions require independent verification."
