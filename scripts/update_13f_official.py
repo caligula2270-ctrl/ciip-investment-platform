@@ -93,7 +93,11 @@ def select_filing(submissions):
         filings.append({"form":arrays["form"][i],"accession":arrays["accessionNumber"][i],
                "primary_document":arrays["primaryDocument"][i],
                "report_date":report,"filed_date":filed})
-    return sorted(filings,key=lambda x:(x["report_date"],x["filed_date"],x["form"]=="13F-HR/A"),reverse=True)[:2]
+    ordered=sorted(filings,key=lambda x:(x["report_date"],x["filed_date"],x["form"]=="13F-HR/A"),reverse=True)
+    by_quarter={}
+    for filing in ordered:
+        by_quarter.setdefault(filing["report_date"],filing)
+    return list(by_quarter.values())[:2]
 
 def document_candidates(directory):
     files=directory.get("directory",{}).get("item",[])
