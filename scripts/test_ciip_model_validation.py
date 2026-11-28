@@ -6,20 +6,24 @@ import json
 import unittest
 from audit_ciip_models import build,load,ROOT
 from build_ciip_per_share import build as build_per_share
+from build_ciip_audits import build as build_audit_dossiers
 from ciip_official_filing_bridges import bridge_history
 
 class TestModelAudit(unittest.TestCase):
     def fixture(self):
         d=copy.deepcopy(load())
-        date=dt.date(2026,10,25)
+        date=dt.date.today()
         for ticker in ("V","MA"):
             c=d["sec"]["companies"][ticker]
             c["official_filing_bridge"]=bridge_history(ticker,c["history"],c["history_quality"],date)
+        d["audits"]=build_audit_dossiers(
+            json.loads((ROOT/"audits/evidence.json").read_text(encoding="utf-8")),
+            d["sec"],dt.datetime.combine(date,dt.time.min,tzinfo=dt.timezone.utc))
         market=json.loads((ROOT/"market-auto.json").read_text(encoding="utf-8"))
         d["models"]=build_per_share(d["inputs"],d["audits"],market,date)
         return d
     def test_5_models_formula_recalculation_and_0_fixed_P0(self):
-        r=build(self.fixture(),dt.date(2026,10,25))
+        r=build(self.fixture(),dt.date.today())
         self.assertEqual(set(r["issuers"]),{"ADBE","MSFT","V","MA","TXN"})
         self.assertEqual(r["original_P0_corrected"],6)
         self.assertEqual(r["original_P0_total"],6)
