@@ -272,6 +272,16 @@ def main():
             if symbol==new:raise
             if symbol in output["companies"]:
                 output["companies"][symbol]["refreshFailure"]={"at":NOW.isoformat(),"reason":str(exc)[:140]}
+            else:
+                # A new EU/security lookup failure is a traceable unavailable
+                # research record, not a reason to block all other issuers.
+                output["companies"][symbol]={
+                    "ticker":symbol,"name":registry["companies"].get(symbol,{}).get("name",symbol),
+                    "researchStatus":"market_provider_unavailable",
+                    "sourceType":"no_current_quote","quote":None,
+                    "valuation":None,"financials":[],"purchaseApproved":False,
+                    "issues":["Market identity/quote not confirmed: "+str(exc)[:140]],
+                    "updatedAt":NOW.isoformat()}
         time.sleep(.16)
     registry["updatedAt"]=NOW.isoformat()
     output["generatedAt"]=NOW.isoformat()
