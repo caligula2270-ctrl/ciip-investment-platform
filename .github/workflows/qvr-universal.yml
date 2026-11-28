@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'quality-value-radar/scripts/universal_market.py'
+      - 'scripts/register_europe.py'
       - 'quality-value-radar/scripts/test_universal.py'
   workflow_dispatch:
     inputs:
@@ -34,6 +35,8 @@ jobs:
         run: |
           python -m py_compile quality-value-radar/scripts/universal_market.py
           python -m unittest discover -s quality-value-radar/scripts -p 'test_universal.py' -v
+      - name: Registrar universo europeo sin inventar fundamentales IFRS
+        run: python scripts/register_europe.py
       - name: Buscar cotizaciones y datos públicos
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
@@ -47,6 +50,8 @@ jobs:
           else
             python quality-value-radar/scripts/universal_market.py --refresh
           fi
+      - name: Recalcular alertas con precios actualizados
+        run: python scripts/research_alerts.py
       - name: Verificar integridad
         run: |
           python - <<'PY'
@@ -63,7 +68,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add quality-value-radar/data/universal_registry.json quality-value-radar/data/universal_results.json
+          git add quality-value-radar/data/universal_registry.json quality-value-radar/data/universal_results.json discovery/europe.json discovery/alerts.json
           if ! git diff --cached --quiet; then
             git commit -m "data(qvr): investigaciones universales"
             git pull --rebase origin main
