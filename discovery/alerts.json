@@ -5,7 +5,74 @@
   "threshold_pct": 25,
   "delivery": "in_app_json_only",
   "notifications_delivered": false,
-  "count": 0,
-  "alerts": [],
+  "count": 6,
+  "alerts": [
+    {
+      "ticker": "AEVA",
+      "type": "13F_QUARTER_END_CHANGE",
+      "manager": "Duquesne Family Office",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "source": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/form13f_20260930.xml",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "HISTORICAL_FILINGS",
+      "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    },
+    {
+      "ticker": "CPRT",
+      "type": "13F_QUARTER_END_CHANGE",
+      "manager": "Markel Group",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-10-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000085/information_table.xml",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "HISTORICAL_FILINGS",
+      "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "13F_QUARTER_END_CHANGE",
+      "manager": "Duquesne Family Office",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "source": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/form13f_20260930.xml",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "HISTORICAL_FILINGS",
+      "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    },
+    {
+      "ticker": "LRCX",
+      "type": "13F_QUARTER_END_CHANGE",
+      "manager": "Duquesne Family Office",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "source": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/form13f_20260930.xml",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "HISTORICAL_FILINGS",
+      "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    },
+    {
+      "ticker": "META",
+      "type": "13F_QUARTER_END_CHANGE",
+      "manager": "Duquesne Family Office",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-16",
+      "source": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/form13f_20260930.xml",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "HISTORICAL_FILINGS",
+      "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    },
+    {
+      "ticker": "TDG",
+      "type": "13F_QUARTER_END_CHANGE",
+      "manager": "Akre Capital Management",
+      "report_date": "2026-09-30",
+      "filing_date": "2026-11-13",
+      "source": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/infotable.xml",
+      "action": "RESEARCH_NOT_TRADE",
+      "confidence": "HISTORICAL_FILINGS",
+      "warning": "13F lagged and limited disclosure. A position change is not a present recommendation."
+    }
+  ],
   "warning": "No automatic purchase approvals; quoted values and DCF assumptions require independent verification."
 }
