@@ -140,7 +140,7 @@ def compare_manager(rec,index):
         for h in filing.get("holdings",[]):
             key=(h["cusip"],h.get("put_call") or "")
             if key not in d:d[key]=dict(h)
-            else:d[key]["reported_value_raw"]+=h["reported_value_usd_thousands"]
+            else:d[key]["reported_value_raw"]+=h["reported_value_raw"]
         return d
     if not current:return []
     latest=positions(current);prior=positions(former) if former else {}
@@ -149,14 +149,13 @@ def compare_manager(rec,index):
         prev=prior.get(key)
         name=" ".join(canonical(h["issuer"]))
         ticker=index.get(name)
-        kind=("NEW_POSITION" if former and prev is None else
-              "INCREASED_REPORTED_VALUE" if former and prev and h["reported_value_usd_thousands"]>prev["reported_value_usd_thousands"] else
-              "DECREASED_REPORTED_VALUE" if former and prev and h["reported_value_usd_thousands"]<prev["reported_value_usd_thousands"] else
-              "REPORTED_HOLDING")
+        # Never compare raw 13F amounts as share purchases, or even
+        # monetary changes, when units are not normalized across filings.
+        kind=("NEW_POSITION" if former and prev is None else "REPORTED_HOLDING")
         output.append({"ticker":ticker,"match_method":"unique_issuer_name_only" if ticker else "unresolved_cusip",
            "issuer":h["issuer"],"cusip":h["cusip"],"type":kind,
-           "manager":rec["manager"],"reported_position_value_usd_thousands":h["reported_value_usd_thousands"],
-           "prior_position_value_usd_thousands":prev["reported_value_usd_thousands"] if prev else None,
+           "manager":rec["manager"],"reported_position_value_raw":h["reported_value_raw"],
+           "prior_position_value_raw":prev["reported_value_raw"] if prev else None,
            "report_date":current["report_date"],"filing_date":current["filed_date"],
            "source_url":current["source_url"],"is_current_position_claim":False,
            "share_volume_verified":False,
