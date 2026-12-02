@@ -1,6 +1,6 @@
 {
   "schema": "ciip-13f-verified-snapshot-v1",
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-12-02",
   "managers_checked": 7,
   "parsed_managers": 7,
   "records": [
@@ -12854,7 +12854,7 @@
       "share_volume_verified": false
     },
     {
-      "ticker": "AEVA",
+      "ticker": null,
       "issuer": "Aeva Technologies Inc",
       "cusip": "00835Q202",
       "type": "EXIT_REPORTED",
@@ -13406,7 +13406,7 @@
       "share_volume_verified": false
     }
   ],
-  "linked_ticker_events": 42,
+  "linked_ticker_events": 41,
   "limitations": [
     "13F holdings are lagged and omit cash, derivatives and many non-US assets",
     "Only unique exact issuer-name matching; unlinked CUSIP must not be guessed",
