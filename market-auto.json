@@ -1,6 +1,6 @@
 {
   "frequency": "weekdays",
-  "generated_at": "2026-12-03T22:10:06.824819+00:00",
+  "generated_at": "2026-12-04T11:34:31.618115+00:00",
   "notes": "Precios de cierre no ajustados en su divisa de cotizacion. No son cotizaciones en tiempo real ni datos fundamentales. Fuentes no garantizadas; confirmar con el mercado primario.",
   "prices": {
     "AAON": {
@@ -217,7 +217,7 @@
       "currency": "USD",
       "date": "2026-12-03",
       "kind": "daily_close",
-      "price": 13.100000381469727,
+      "price": 13.109999656677246,
       "source": "Yahoo Finance (chart)",
       "symbol": "NTDOY",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/NTDOY?range=10d&interval=1d",
