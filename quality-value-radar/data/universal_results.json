@@ -8,8 +8,8 @@
       "exchangeName": "NMS",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 476.709991,
-        "date": "2026-12-08",
+        "price": 457.890015,
+        "date": "2026-12-09",
         "currency": "USD",
         "name": "Microsoft Corporation",
         "instrumentType": "EQUITY",
@@ -17,7 +17,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "indicative_research_only",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -149,8 +149,8 @@
       "exchangeName": "NMS",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 286.230011,
-        "date": "2026-12-08",
+        "price": 282.540009,
+        "date": "2026-12-09",
         "currency": "USD",
         "name": "Alphabet Inc.",
         "instrumentType": "EQUITY",
@@ -158,7 +158,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "indicative_research_only",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -290,8 +290,8 @@
       "exchangeName": "NYQ",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 436.775513,
-        "date": "2026-12-08",
+        "price": 439.720001,
+        "date": "2026-12-09",
         "currency": "USD",
         "name": "Visa Inc.",
         "instrumentType": "EQUITY",
@@ -299,7 +299,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/V/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "insufficient_cash_data",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -324,8 +324,8 @@
       "exchangeName": "NYQ",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 676.628113,
-        "date": "2026-12-08",
+        "price": 676.700012,
+        "date": "2026-12-09",
         "currency": "USD",
         "name": "Mastercard Incorporated",
         "instrumentType": "EQUITY",
@@ -333,7 +333,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/MA/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "indicative_research_only",
       "fundamentalSource": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
       "sourceType": "SEC US-GAAP reported 10-K",
@@ -465,8 +465,8 @@
       "exchangeName": "GER",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 190.940002,
-        "date": "2026-12-08",
+        "price": 193.220001,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "SAP SE",
         "instrumentType": "EQUITY",
@@ -474,7 +474,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/SAP.DE/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -492,8 +492,8 @@
       "exchangeName": "MCE",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 10.612,
-        "date": "2026-12-08",
+        "price": 10.758,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "Banco Santander, S.A.",
         "instrumentType": "EQUITY",
@@ -501,7 +501,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/SAN.MC/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -519,8 +519,8 @@
       "exchangeName": "JPX",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 3484.0,
-        "date": "2026-12-07",
+        "price": 3368.0,
+        "date": "2026-12-09",
         "currency": "JPY",
         "name": "Toyota Motor Corporation",
         "instrumentType": "EQUITY",
@@ -528,7 +528,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/7203.T/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -546,8 +546,8 @@
       "exchangeName": "AMS",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 1223.0,
-        "date": "2026-12-08",
+        "price": 1200.0,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "ASML Holding N.V.",
         "instrumentType": "EQUITY",
@@ -555,7 +555,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/ASML.AS/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -573,8 +573,8 @@
       "exchangeName": "PAR",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 395.049988,
-        "date": "2026-12-08",
+        "price": 395.850006,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
         "instrumentType": "EQUITY",
@@ -582,7 +582,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/MC.PA/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -600,8 +600,8 @@
       "exchangeName": "PAR",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 464.850006,
-        "date": "2026-12-08",
+        "price": 464.450012,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "L'Oréal S.A.",
         "instrumentType": "EQUITY",
@@ -609,7 +609,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/OR.PA/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -627,8 +627,8 @@
       "exchangeName": "PAR",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 196.779999,
-        "date": "2026-12-08",
+        "price": 201.699997,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "Airbus SE",
         "instrumentType": "EQUITY",
@@ -636,7 +636,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/AIR.PA/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -654,8 +654,8 @@
       "exchangeName": "MCE",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 59.580002,
-        "date": "2026-12-08",
+        "price": 59.779999,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "Industria de Diseño Textil, S.A.",
         "instrumentType": "EQUITY",
@@ -663,7 +663,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/ITX.MC/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -681,8 +681,8 @@
       "exchangeName": "MCE",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 23.52,
-        "date": "2026-12-08",
+        "price": 23.139999,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "Iberdrola, S.A.",
         "instrumentType": "EQUITY",
@@ -690,7 +690,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/IBE.MC/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -708,8 +708,8 @@
       "exchangeName": "MCE",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 21.84,
-        "date": "2026-12-08",
+        "price": 22.219999,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
         "instrumentType": "EQUITY",
@@ -717,7 +717,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/BBVA.MC/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -735,8 +735,8 @@
       "exchangeName": "PAR",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 1257.0,
-        "date": "2026-12-08",
+        "price": 1247.0,
+        "date": "2026-12-09",
         "currency": "EUR",
         "name": "Hermès International Société en commandite par actions",
         "instrumentType": "EQUITY",
@@ -744,7 +744,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/RMS.PA/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -762,8 +762,8 @@
       "exchangeName": "CPH",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 281.799988,
-        "date": "2026-12-08",
+        "price": 285.149994,
+        "date": "2026-12-09",
         "currency": "DKK",
         "name": "Novo Nordisk A/S",
         "instrumentType": "EQUITY",
@@ -771,7 +771,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/NOVO-B.CO/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -789,8 +789,8 @@
       "exchangeName": "EBS",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 87.599998,
-        "date": "2026-12-08",
+        "price": 86.860001,
+        "date": "2026-12-09",
         "currency": "CHF",
         "name": "Nestlé S.A.",
         "instrumentType": "EQUITY",
@@ -798,7 +798,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/NESN.SW/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -823,7 +823,7 @@
       ],
       "updatedAt": "2026-11-28T16:55:17.038105+00:00",
       "refreshFailure": {
-        "at": "2026-12-08T19:45:32.310766+00:00",
+        "at": "2026-12-09T22:44:30.390194+00:00",
         "reason": "HTTP Error 404: Not Found"
       }
     },
@@ -834,8 +834,8 @@
       "exchangeName": "LSE",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 14538.0,
-        "date": "2026-12-08",
+        "price": 14458.0,
+        "date": "2026-12-09",
         "currency": "GBp",
         "name": "AstraZeneca PLC",
         "instrumentType": "EQUITY",
@@ -843,7 +843,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/AZN.L/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -861,8 +861,8 @@
       "exchangeName": "LSE",
       "instrumentType": "EQUITY",
       "quote": {
-        "price": 3300.0,
-        "date": "2026-12-08",
+        "price": 3332.0,
+        "date": "2026-12-09",
         "currency": "GBp",
         "name": "RELX PLC",
         "instrumentType": "EQUITY",
@@ -870,7 +870,7 @@
         "sourceUrl": "https://finance.yahoo.com/quote/REL.L/history/",
         "provider": "Yahoo chart, cotización no garantizada / cierre fechado"
       },
-      "updatedAt": "2026-12-08T19:45:32.310766+00:00",
+      "updatedAt": "2026-12-09T22:44:30.390194+00:00",
       "researchStatus": "quote_only",
       "fundamentalSource": null,
       "sourceType": "market_quote_only",
@@ -883,7 +883,7 @@
     }
   },
   "purchasesEnabled": false,
-  "generatedAt": "2026-12-08T19:45:32.310766+00:00",
+  "generatedAt": "2026-12-09T22:44:30.390194+00:00",
   "count": 20,
   "methodology": "Official SEC US-GAAP when provided; global equities with no standardized official filings remain quote-only"
 }
