@@ -1,6 +1,6 @@
 {
   "schema": "qvr-economic-model-v9",
-  "generatedAt": "2026-12-03T11:41:28.423127+00:00",
+  "generatedAt": "2026-12-10T00:09:34.888829+00:00",
   "assumptionsAsOf": "2026-10-25",
   "companyCount": 6,
   "models": {
@@ -97,8 +97,8 @@
         "guideRevenueMidMillions": 26601.0,
         "spotShareBaseMillions": 410.5
       },
-      "currentQuote": 222.81,
-      "currentQuoteDate": "2026-12-02",
+      "currentQuote": 208.1,
+      "currentQuoteDate": "2026-12-09",
       "legacyModelBaseValue": 424.73,
       "scenarioInputs": {
         "bear": {
@@ -223,8 +223,8 @@
         "guideRevenueMidMillions": 23395.5,
         "spotShareBaseMillions": 267.236
       },
-      "currentQuote": 276.53,
-      "currentQuoteDate": "2026-12-02",
+      "currentQuote": 284.44,
+      "currentQuoteDate": "2026-12-09",
       "legacyModelBaseValue": 431.82,
       "scenarioInputs": {
         "bear": {
@@ -344,8 +344,8 @@
         "historicalSpotSharesMillions": 926.298293,
         "acvControlConsiderationMillions": 1801.021081
       },
-      "currentQuote": 29.66,
-      "currentQuoteDate": "2026-12-02",
+      "currentQuote": 30.59,
+      "currentQuoteDate": "2026-12-09",
       "legacyModelBaseValue": 33.22,
       "scenarioInputs": {
         "bear": {
@@ -401,7 +401,7 @@
       "scenarios": {
         "bear": {
           "status": "acquisition_cohort_hypothesis",
-          "valuePerShare": 618.38,
+          "valuePerShare": 619.36,
           "annualCashAfterNewAcquisitionsMillions": [
             934.9,
             944.3,
@@ -420,7 +420,7 @@
         },
         "base": {
           "status": "acquisition_cohort_hypothesis",
-          "valuePerShare": 906.66,
+          "valuePerShare": 908.09,
           "annualCashAfterNewAcquisitionsMillions": [
             700.1,
             774.3,
@@ -439,7 +439,7 @@
         },
         "bull": {
           "status": "acquisition_cohort_hypothesis",
-          "valuePerShare": 1025.3,
+          "valuePerShare": 1026.92,
           "annualCashAfterNewAcquisitionsMillions": [
             446.0,
             526.3,
@@ -463,11 +463,11 @@
         "h1OrganicRevenueGrowthPct": 4,
         "reportingCurrency": "USD",
         "tradingCurrency": "CAD",
-        "fxFromIssuerDataset": 1.42728
+        "fxFromIssuerDataset": 1.42954
       },
-      "currentQuote": 3257.3601,
-      "currentQuoteDate": "2026-12-02",
-      "legacyModelBaseValue": 1218.5,
+      "currentQuote": 3070.0,
+      "currentQuoteDate": "2026-12-09",
+      "legacyModelBaseValue": 1220.43,
       "scenarioInputs": {
         "bear": {
           "organicFcfGrowthPct": 1,
@@ -497,8 +497,8 @@
       "comparisonOnly": true,
       "verifiedBuyPrice": null,
       "range": {
-        "low": 618.38,
-        "high": 1025.3
+        "low": 619.36,
+        "high": 1026.92
       }
     },
     "ASML": {
@@ -519,8 +519,8 @@
       "scenarios": {
         "bear": {
           "status": "illustrative_unreconciled_equity_proxy",
-          "valuePerShare": 139.6,
-          "rawDiscountedCashPerShare": 139.6,
+          "valuePerShare": 140.29,
+          "rawDiscountedCashPerShare": 140.29,
           "fundingGapPerShare": 0,
           "annualCashMillions": [
             5429.0,
@@ -538,8 +538,8 @@
         },
         "base": {
           "status": "illustrative_unreconciled_equity_proxy",
-          "valuePerShare": 428.45,
-          "rawDiscountedCashPerShare": 428.45,
+          "valuePerShare": 430.6,
+          "rawDiscountedCashPerShare": 430.6,
           "fundingGapPerShare": 0,
           "annualCashMillions": [
             8900.0,
@@ -557,8 +557,8 @@
         },
         "bull": {
           "status": "illustrative_unreconciled_equity_proxy",
-          "valuePerShare": 846.4,
-          "rawDiscountedCashPerShare": 846.4,
+          "valuePerShare": 850.64,
+          "rawDiscountedCashPerShare": 850.64,
           "fundingGapPerShare": 0,
           "annualCashMillions": [
             11387.55,
@@ -585,11 +585,11 @@
         "sharesMillions": 385.417665,
         "reportingCurrency": "EUR",
         "quoteCurrency": "USD",
-        "fx": 1.083541
+        "fx": 1.088969
       },
-      "currentQuote": 1311.45,
-      "currentQuoteDate": "2026-12-02",
-      "legacyModelBaseValue": 349.71,
+      "currentQuote": 1309.24,
+      "currentQuoteDate": "2026-12-09",
+      "legacyModelBaseValue": 351.47,
       "scenarioInputs": {
         "bear": {
           "salesGrowthAfterFY2026Pct": 0,
@@ -619,8 +619,8 @@
       "comparisonOnly": true,
       "verifiedBuyPrice": null,
       "range": {
-        "low": 139.6,
-        "high": 846.4
+        "low": 140.29,
+        "high": 850.64
       }
     },
     "DNP.WA": {
@@ -895,8 +895,8 @@
         "leaseROUDepreciationNotSeparatelyDisclosedHere": true,
         "cashFormula": "NOPAT + estimated EBITDA-EBIT D&A - maintenance CAPEX - new store CAPEX - logistics CAPEX - delta NWC"
       },
-      "currentQuote": 36.93,
-      "currentQuoteDate": "2026-12-01",
+      "currentQuote": 35.97,
+      "currentQuoteDate": "2026-12-09",
       "legacyModelBaseValue": 8.91,
       "scenarioInputs": {
         "bear": {

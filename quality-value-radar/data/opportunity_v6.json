@@ -1,7 +1,7 @@
 {
   "schema": "qvr-v6",
-  "generatedAt": "2026-12-03T11:41:27.433416+00:00",
-  "asOf": "2026-12-03",
+  "generatedAt": "2026-12-10T00:09:33.543345+00:00",
+  "asOf": "2026-12-10",
   "focus": [
     "ADBE",
     "INTU",
@@ -31,8 +31,8 @@
         }
       },
       "qualityScore": 91,
-      "price": 222.81,
-      "quoteDate": "2026-12-02",
+      "price": 208.1,
+      "quoteDate": "2026-12-09",
       "fy": "2025-11-28",
       "normalizedOwnerFcfPerShare": 13.431155595071765,
       "historicalPownerFcf": 38.41,
@@ -107,12 +107,12 @@
       ],
       "baseValue": 424.73,
       "entryPrice": 155.49,
-      "priceToEntryGapPct": -30.2,
-      "marginVsBasePct": 47.5,
+      "priceToEntryGapPct": -25.3,
+      "marginVsBasePct": 51.0,
       "tenYearIndicativePv": 403.92,
       "projectedIrrPct": {
-        "fiveYear": 28.24,
-        "tenYear": 19.87
+        "fiveYear": 30.19,
+        "tenYear": 20.91
       },
       "valuationMethod": "Equity owner-FCF per share; DCF + historically capped P/owner-FCF exit; no balance-sheet EV bridge",
       "warnings": [
@@ -141,8 +141,8 @@
         }
       },
       "qualityScore": 87,
-      "price": 276.53,
-      "quoteDate": "2026-12-02",
+      "price": 284.44,
+      "quoteDate": "2026-12-09",
       "fy": "2026-07-31",
       "normalizedOwnerFcfPerShare": 14.681950024497796,
       "historicalPownerFcf": 53.48,
@@ -217,12 +217,12 @@
       ],
       "baseValue": 431.82,
       "entryPrice": 158.45,
-      "priceToEntryGapPct": -42.7,
-      "marginVsBasePct": 36.0,
+      "priceToEntryGapPct": -44.3,
+      "marginVsBasePct": 34.1,
       "tenYearIndicativePv": 398.18,
       "projectedIrrPct": {
-        "fiveYear": 22.79,
-        "tenYear": 16.53
+        "fiveYear": 22.04,
+        "tenYear": 16.13
       },
       "valuationMethod": "Equity owner-FCF per share; DCF + historically capped P/owner-FCF exit; no balance-sheet EV bridge",
       "warnings": [
@@ -251,8 +251,8 @@
         }
       },
       "qualityScore": 55,
-      "price": 29.66,
-      "quoteDate": "2026-12-02",
+      "price": 30.59,
+      "quoteDate": "2026-12-09",
       "fy": "2026-07-31",
       "normalizedOwnerFcfPerShare": 1.2201239916799373,
       "historicalPownerFcf": 37.15,
@@ -323,12 +323,12 @@
       ],
       "baseValue": 33.22,
       "entryPrice": 13.03,
-      "priceToEntryGapPct": -56.1,
-      "marginVsBasePct": 10.7,
+      "priceToEntryGapPct": -57.4,
+      "marginVsBasePct": 7.9,
       "tenYearIndicativePv": 30.9,
       "projectedIrrPct": {
-        "fiveYear": 14.27,
-        "tenYear": 12.05
+        "fiveYear": 13.5,
+        "tenYear": 11.64
       },
       "valuationMethod": "Equity owner-FCF per share; DCF + historically capped P/owner-FCF exit; no balance-sheet EV bridge",
       "warnings": [
@@ -357,8 +357,8 @@
         }
       },
       "qualityScore": null,
-      "quoteDate": "2026-12-02",
-      "price": 3257.3601,
+      "quoteDate": "2026-12-09",
+      "price": 3070.0,
       "valuationLevel": "preliminary",
       "investmentAction": "research_only",
       "sourceUrl": "https://www.csisoftware.com/constellation-software-inc-announces-results-for-the-second-quarter-ended-june-30-2026-and-declares-quarterly-dividend/",
@@ -373,19 +373,19 @@
       },
       "scenarios": {
         "bear": {
-          "value": 841.44
+          "value": 842.78
         },
         "base": {
-          "value": 1218.5
+          "value": 1220.43
         },
         "bull": {
-          "value": 1663.74
+          "value": 1666.38
         }
       },
-      "baseValue": 1218.5,
-      "entryPrice": 757.3,
-      "marginVsBasePct": -167.3,
-      "priceToEntryGapPct": -76.8,
+      "baseValue": 1220.43,
+      "entryPrice": 758.5,
+      "marginVsBasePct": -151.6,
+      "priceToEntryGapPct": -75.3,
       "warnings": [
         "Adquisiciones consumen caja y crean crecimiento; FCFA2S no equivale a caja repartible después de adquisiciones.",
         "Entry threshold illustrative, not a recommendation",
@@ -412,8 +412,8 @@
         }
       },
       "qualityScore": null,
-      "quoteDate": "2026-12-02",
-      "price": 1311.45,
+      "quoteDate": "2026-12-09",
+      "price": 1309.24,
       "valuationLevel": "preliminary",
       "investmentAction": "research_only",
       "sourceUrl": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
@@ -428,19 +428,19 @@
       },
       "scenarios": {
         "bear": {
-          "value": 235.72
+          "value": 236.9
         },
         "base": {
-          "value": 349.71
+          "value": 351.47
         },
         "bull": {
-          "value": 488.12
+          "value": 490.56
         }
       },
-      "baseValue": 349.71,
-      "entryPrice": 212.15,
-      "marginVsBasePct": -275.0,
-      "priceToEntryGapPct": -83.8,
+      "baseValue": 351.47,
+      "entryPrice": 213.21,
+      "marginVsBasePct": -272.5,
+      "priceToEntryGapPct": -83.7,
       "warnings": [
         "ASML cotiza en Nasdaq en USD; modelo parte de EUR. FCF sensible a anticipos de clientes y ciclo de semiconductores.",
         "Entry threshold illustrative, not a recommendation",
@@ -467,8 +467,8 @@
         }
       },
       "qualityScore": null,
-      "quoteDate": "2026-12-01",
-      "price": 36.93,
+      "quoteDate": "2026-12-09",
+      "price": 35.97,
       "valuationLevel": "preliminary",
       "investmentAction": "research_only",
       "sourceUrl": "https://grupadino.pl/en/financial-reports/",
@@ -494,8 +494,8 @@
       },
       "baseValue": 8.91,
       "entryPrice": 5.46,
-      "marginVsBasePct": -314.5,
-      "priceToEntryGapPct": -85.2,
+      "marginVsBasePct": -303.7,
+      "priceToEntryGapPct": -84.8,
       "warnings": [
         "Capex de expansión de tiendas elevado; FCF actual no mide plenamente valor de futuras aperturas. Split de 10:1 incorporado.",
         "Entry threshold illustrative, not a recommendation",

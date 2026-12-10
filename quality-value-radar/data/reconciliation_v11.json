@@ -1,6 +1,6 @@
 {
   "schema": "qvr-reconciliation-v11",
-  "generatedAt": "2026-12-03T11:41:28.519248+00:00",
+  "generatedAt": "2026-12-10T00:09:34.961728+00:00",
   "models": {
     "ADBE": {
       "status": "partially_corrected",
@@ -81,7 +81,7 @@
       "outstanding": [
         "No verified realized return on purchased cohorts"
       ],
-      "illustrativeBase": 906.66,
+      "illustrativeBase": 908.09,
       "approvedTarget": null,
       "sourceURLs": [
         "https://www.csisoftware.com/constellation-software-inc-announces-results-for-the-fourth-quarter-and-year-ended-december-31-2025-and-declares-quarterly-dividend/",
@@ -101,7 +101,7 @@
         "2026 Q3 equity bridge not reconciled item-by-item",
         "FY2025 balance cannot be contemporaneous equity bridge"
       ],
-      "illustrativeBase": 428.45,
+      "illustrativeBase": 430.6,
       "approvedTarget": null,
       "sourceURLs": [
         "https://www.asml.com/investors/annual-report/2025/financials",

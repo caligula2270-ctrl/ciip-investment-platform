@@ -20,7 +20,7 @@
       "status": "preliminary_valuation",
       "reason": "FCFA2S es definición no GAAP; CAD por cotización frente USD reportados, adquisición intensiva e IRGA exigen conciliación.",
       "valuation": {
-        "marketImpliedFiveYearFcfGrowthPct": 33.62,
+        "marketImpliedFiveYearFcfGrowthPct": 31.85,
         "growthReference": "Reverse DCF uses flat per-share terminal share count; NOT management guidance",
         "historicalPfcfCrossCheck": "unavailable: comparable split-and-FX-adjusted fiscal prices not independently normalized",
         "reinvestmentAdjustment": "Not separately modeled: acquisitions / development CAPEX must be reviewed",
@@ -45,16 +45,16 @@
         "tradingCurrency": "CAD",
         "sharesMillions": 21.19153,
         "fx": {
-          "rate": 1.42728,
-          "date": "2026-12-03",
+          "rate": 1.42954,
+          "date": "2026-12-10",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?range=5d&interval=1d"
         },
-        "bear": 841.44,
-        "base": 1218.5,
-        "bull": 1663.74,
-        "quotePrice": 3257.3601,
-        "quoteDate": "2026-12-02",
-        "indicativeMarginPct": -167.3,
+        "bear": 842.78,
+        "base": 1220.43,
+        "bull": 1666.38,
+        "quotePrice": 3070.0,
+        "quoteDate": "2026-12-09",
+        "indicativeMarginPct": -151.6,
         "assumptions": {
           "baseGrowthPct": 7.000000000000001,
           "discountPct": 12.5,
@@ -110,16 +110,16 @@
         "tradingCurrency": "USD",
         "sharesMillions": 385.417665,
         "fx": {
-          "rate": 1.083541,
-          "date": "2026-12-03",
+          "rate": 1.088969,
+          "date": "2026-12-10",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?range=5d&interval=1d"
         },
-        "bear": 235.72,
-        "base": 349.71,
-        "bull": 488.12,
-        "quotePrice": 1311.45,
-        "quoteDate": "2026-12-02",
-        "indicativeMarginPct": -275.0,
+        "bear": 236.9,
+        "base": 351.47,
+        "bull": 490.56,
+        "quotePrice": 1309.24,
+        "quoteDate": "2026-12-09",
+        "indicativeMarginPct": -272.5,
         "assumptions": {
           "baseGrowthPct": 7.000000000000001,
           "discountPct": 11.5,
@@ -181,15 +181,15 @@
         "sharesMillions": 980.4,
         "fx": {
           "rate": 1,
-          "date": "2026-12-01",
+          "date": "2026-12-09",
           "source": "same currency"
         },
         "bear": 6.07,
         "base": 8.91,
         "bull": 12.28,
-        "quotePrice": 36.93,
-        "quoteDate": "2026-12-01",
-        "indicativeMarginPct": -314.5,
+        "quotePrice": 35.97,
+        "quoteDate": "2026-12-09",
+        "indicativeMarginPct": -303.7,
         "assumptions": {
           "baseGrowthPct": 9.5,
           "discountPct": 12.0,
@@ -207,5 +207,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-03T11:41:27.186049+00:00"
+  "generatedAt": "2026-12-10T00:09:33.292822+00:00"
 }
