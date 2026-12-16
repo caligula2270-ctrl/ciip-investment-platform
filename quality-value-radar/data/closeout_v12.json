@@ -1,6 +1,6 @@
 {
   "schema": "qvr-closeout-v12",
-  "generatedAt": "2026-12-10T00:09:34.994941+00:00",
+  "generatedAt": "2026-12-16T19:29:53.350406+00:00",
   "models": {
     "ADBE": {
       "company": "ADBE",
@@ -102,7 +102,7 @@
         "Terminal value after acquisition funding",
         "Latest acquisition ROIC and available capital"
       ],
-      "previousResearchBase": 908.09,
+      "previousResearchBase": 919.81,
       "status": "material_claims_missing",
       "acquisitionCommitments": {
         "cashConsiderationUSDMillions": 669,
@@ -126,7 +126,7 @@
         "Nonoperating portfolio marks and financing consistency",
         "Working capital customer prepayment normalization"
       ],
-      "previousResearchBase": 430.6,
+      "previousResearchBase": 421.83,
       "status": "material_claims_missing",
       "interimBalancePartial": {
         "liquidAssetsEURMillions": 12735.1,

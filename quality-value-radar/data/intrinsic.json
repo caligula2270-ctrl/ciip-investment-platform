@@ -1,6 +1,6 @@
 {
   "schema": "qvr-auto-v1",
-  "generatedAt": "2026-12-10T00:09:07.611321+00:00",
+  "generatedAt": "2026-12-16T19:29:18.647899+00:00",
   "source": "US SEC companyfacts; historical daily prices from Yahoo Finance",
   "methodology": "Conservative research screen, not a transaction recommendation.",
   "companies": {
@@ -146,9 +146,9 @@
       "valueFromHistoricalMultiple": 66.79,
       "fairValue": null,
       "quote": {
-        "price": 30.59,
+        "price": 32.89,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -197,7 +197,7 @@
       },
       "modelProFormaStatus": "not_adjusted",
       "legacyFairValue": 39.16,
-      "legacyMarginPct": 21.9,
+      "legacyMarginPct": 16.0,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -445,9 +445,9 @@
       "valueFromHistoricalMultiple": 943.32,
       "fairValue": null,
       "quote": {
-        "price": 1081.25,
+        "price": 1016.47,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -532,7 +532,7 @@
         ]
       },
       "legacyFairValue": 534.97,
-      "legacyMarginPct": -102.1,
+      "legacyMarginPct": -90.0,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -621,8 +621,8 @@
           "fcfPerShare": 14.3077,
           "shares": 481000000.0,
           "roicProxyPct": 29.25,
-          "historicalPfcf": 45.74,
-          "historicalPriceDate": "2021-12-10"
+          "historicalPfcf": null,
+          "historicalPriceDate": null
         },
         {
           "fyEnd": "2022-12-02",
@@ -695,14 +695,9 @@
       "fcfPositiveYears": 5,
       "netDebtToFcf": 0.08,
       "normalizedFcfPerShare": 17.5072,
-      "historicalPfcfMedian": 29.47,
-      "historicalPfcfSamples": 5,
+      "historicalPfcfMedian": 25.61,
+      "historicalPfcfSamples": 4,
       "historicalPfcfObservations": [
-        {
-          "fiscalEnd": "2021-12-03",
-          "priceDate": "2021-12-10",
-          "pfcf": 45.74
-        },
         {
           "fiscalEnd": "2022-12-02",
           "priceDate": "2022-12-02",
@@ -727,12 +722,12 @@
       "dcfBear": 198.12,
       "dcfBase": 292.62,
       "dcfBull": 408.04,
-      "valueFromHistoricalMultiple": 515.94,
+      "valueFromHistoricalMultiple": 448.36,
       "fairValue": null,
       "quote": {
-        "price": 208.1,
+        "price": 199.795,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -829,8 +824,8 @@
           "No usar con entidades financieras; revisar estados contables para decisiones de compra"
         ]
       },
-      "legacyFairValue": 381.95,
-      "legacyMarginPct": 45.5,
+      "legacyFairValue": 354.92,
+      "legacyMarginPct": 43.7,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -838,10 +833,10 @@
           17.5072,
           23.0726
         ],
-        "historicalPfcfMedian": 29.47,
+        "historicalPfcfMedian": 25.61,
         "historicalRevenueCagrPct": 13.05,
         "forecastGrowthCeilingPct": 10,
-        "dcfVsMultipleDifferencePct": 76.3,
+        "dcfVsMultipleDifferencePct": 53.2,
         "roicAdjustedPct": 40.32,
         "ownerCashFlow": {
           "status": "computed",
@@ -881,7 +876,6 @@
         },
         "blocks": [
           "Owner DCF and historical owner multiple disagree or missing",
-          "DCF and historical multiple insufficiently aligned",
           "Stock-based compensation and acquisition cash flow have not been independently reconciled"
         ],
         "cashFlowDefinition": "CFO minus reported capex; SBC and acquisition spending reconciliation pending"
@@ -1071,9 +1065,9 @@
       "valueFromHistoricalMultiple": 432.56,
       "fairValue": null,
       "quote": {
-        "price": 663.78,
+        "price": 609.485,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -1152,7 +1146,7 @@
         ]
       },
       "legacyFairValue": 357.09,
-      "legacyMarginPct": -85.9,
+      "legacyMarginPct": -70.7,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -1350,9 +1344,9 @@
       "valueFromHistoricalMultiple": 228.95,
       "fairValue": null,
       "quote": {
-        "price": 230.645,
+        "price": 228.62,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -1389,7 +1383,7 @@
         ]
       },
       "legacyFairValue": 140.68,
-      "legacyMarginPct": -64.0,
+      "legacyMarginPct": -62.5,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -1583,9 +1577,9 @@
       "valueFromHistoricalMultiple": 162.31,
       "fairValue": null,
       "quote": {
-        "price": 196.62,
+        "price": 191.085,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -1622,7 +1616,7 @@
         ]
       },
       "legacyFairValue": 94.59,
-      "legacyMarginPct": -107.9,
+      "legacyMarginPct": -102.0,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2102,9 +2096,9 @@
       "valueFromHistoricalMultiple": 738.44,
       "fairValue": null,
       "quote": {
-        "price": 284.44,
+        "price": 270.315,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -2202,7 +2196,7 @@
         ]
       },
       "legacyFairValue": 512.35,
-      "legacyMarginPct": 44.5,
+      "legacyMarginPct": 47.2,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2355,9 +2349,7 @@
         "blendedWeightDcfPct": 60,
         "historicalWeightPct": 40
       },
-      "warnings": [
-        "FCF TTM calculado; precio objetivo anterior aún basado en mediana anual. Revisar si difieren"
-      ],
+      "warnings": [],
       "fiscalEnd": "2025-10-31",
       "revenueCagrPct": 4.95,
       "roicProxyMedianPct": null,
@@ -2394,30 +2386,23 @@
       "valueFromHistoricalMultiple": 181.85,
       "fairValue": null,
       "quote": {
-        "price": 300.62,
+        "price": 308.45,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
       "fundamentalQualityGate": false,
       "classification": "needs_review",
       "recentFinancials": {
-        "status": "available",
+        "status": "partial",
         "periodEnd": "2026-07-31",
         "filedAt": "2026-09-02",
         "fiscalYearEnd": "2025-10-31",
         "method": "FY + YTD actual - YTD comparable (SEC 10-K/10-Q; filing dates verified)",
-        "values": {
-          "revenue": 6582000000.0,
-          "cfo": 1604000000.0,
-          "capex": 135000000.0,
-          "ebit": 1333000000.0,
-          "net_income": 1260000000.0
-        },
+        "values": {},
         "sourceUrl": "https://www.sec.gov",
-        "tags": "Comparar CFO y CAPEX como flujos acumulados de exactamente el mismo periodo; ausencia = sin TTM",
-        "fcf": 1469000000.0
+        "tags": "Comparar CFO y CAPEX como flujos acumulados de exactamente el mismo periodo; ausencia = sin TTM"
       },
       "adjustedRoic": {
         "status": "available",
@@ -2494,7 +2479,7 @@
         ]
       },
       "legacyFairValue": 123.89,
-      "legacyMarginPct": -142.7,
+      "legacyMarginPct": -149.0,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2692,9 +2677,9 @@
       "valueFromHistoricalMultiple": 434.73,
       "fairValue": null,
       "quote": {
-        "price": 622.81,
+        "price": 624.73,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -2792,7 +2777,7 @@
         ]
       },
       "legacyFairValue": 353.15,
-      "legacyMarginPct": -76.4,
+      "legacyMarginPct": -76.9,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2990,9 +2975,9 @@
       "valueFromHistoricalMultiple": 258.05,
       "fairValue": null,
       "quote": {
-        "price": 238.24,
+        "price": 236.54,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -3090,7 +3075,7 @@
         ]
       },
       "legacyFairValue": 216.33,
-      "legacyMarginPct": -10.1,
+      "legacyMarginPct": -9.3,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -3286,9 +3271,9 @@
       "valueFromHistoricalMultiple": 99.19,
       "fairValue": null,
       "quote": {
-        "price": 284.52,
+        "price": 271.12,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -3386,7 +3371,7 @@
         ]
       },
       "legacyFairValue": 51.58,
-      "legacyMarginPct": -451.6,
+      "legacyMarginPct": -425.6,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -3585,9 +3570,9 @@
       "valueFromHistoricalMultiple": 262.66,
       "fairValue": null,
       "quote": {
-        "price": 83.39,
+        "price": 77.41,
         "currency": "USD",
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -3623,7 +3608,7 @@
         ]
       },
       "legacyFairValue": 146.98,
-      "legacyMarginPct": 43.3,
+      "legacyMarginPct": 47.3,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -3716,14 +3701,14 @@
   "attempted": 16,
   "enhancement": {
     "version": "2.0",
-    "generatedAt": "2026-12-10T00:09:28.317461+00:00",
+    "generatedAt": "2026-12-16T19:29:46.134198+00:00",
     "period": "Anual SEC + último 10-Q compatible",
     "roic": "NOPAT / capital invertido medio con tasa efectiva y arrendamientos si reportados",
     "enriched": 12
   },
   "economicUpgrade": {
     "version": "4.0-precheck",
-    "generatedAt": "2026-12-10T00:09:33.211817+00:00",
+    "generatedAt": "2026-12-16T19:29:51.477326+00:00",
     "reviewed": 16,
     "status": "No automatic discounts until owner FCF and M&A are reconciled"
   }
