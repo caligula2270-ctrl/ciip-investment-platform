@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "companies": {
     "ADXN": {
       "approval": false,
@@ -8,6 +8,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -54,6 +55,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -74,6 +76,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -120,6 +123,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -140,6 +144,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -186,6 +191,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -206,6 +212,7 @@
       "inputs": {},
       "issues": [
         "Missing or unusable SEC 10-K CFO, revenue or capital expenditure",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -252,6 +259,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -272,6 +280,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -307,6 +316,7 @@
         "Peak-capex adjustment is a stress, NOT verified maintenance CAPEX",
         "Capitalized software, leases, acquisitions and full working-capital bridge not independently reviewed",
         "Diluted shares are quarterly weighted averages, not current fully diluted shares",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -406,6 +416,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -426,6 +437,7 @@
       "inputs": {},
       "issues": [
         "Missing or unusable SEC 10-K CFO, revenue or capital expenditure",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -472,6 +484,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -492,6 +505,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -538,6 +552,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -558,6 +573,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -604,6 +620,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -624,6 +641,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -670,6 +688,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -690,6 +709,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -736,6 +756,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -756,6 +777,7 @@
       "inputs": {},
       "issues": [
         "Sector-specific valuation requires a validated model; no generic DCF",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
@@ -802,6 +824,7 @@
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan"
       ],
       "market_gap_pct": null,
@@ -822,6 +845,7 @@
       "inputs": {},
       "issues": [
         "Missing or unusable SEC 10-K CFO, revenue or capital expenditure",
+        "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
         "No new SEC issuer facts in current scan",
