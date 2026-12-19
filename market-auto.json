@@ -1,6 +1,6 @@
 {
   "frequency": "weekdays",
-  "generated_at": "2026-12-18T02:30:43.115242+00:00",
+  "generated_at": "2026-12-19T02:21:03.050869+00:00",
   "notes": "Precios de cierre no ajustados en su divisa de cotizacion. No son cotizaciones en tiempo real ni datos fundamentales. Fuentes no garantizadas; confirmar con el mercado primario.",
   "prices": {
     "AAON": {
@@ -175,9 +175,9 @@
     },
     "MEDP": {
       "currency": "USD",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "daily_close",
-      "price": 623.6400146484375,
+      "price": 631.0399780273438,
       "source": "Yahoo Finance (chart)",
       "symbol": "MEDP",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/MEDP?range=10d&interval=1d",
@@ -195,9 +195,9 @@
     },
     "META": {
       "currency": "USD",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "daily_close",
-      "price": 677.9099731445312,
+      "price": 703.7999877929688,
       "source": "Yahoo Finance (chart)",
       "symbol": "META",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=10d&interval=1d",
@@ -215,9 +215,9 @@
     },
     "NTDOY": {
       "currency": "USD",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "kind": "daily_close",
-      "price": 13.239999771118164,
+      "price": 13.819999694824219,
       "source": "Yahoo Finance (chart)",
       "symbol": "NTDOY",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/NTDOY?range=10d&interval=1d",
@@ -295,9 +295,9 @@
     },
     "TBBB": {
       "currency": "USD",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "daily_close",
-      "price": 65.63999938964844,
+      "price": 65.06999969482422,
       "source": "Yahoo Finance (chart)",
       "symbol": "TBBB",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/TBBB?range=10d&interval=1d",
@@ -315,9 +315,9 @@
     },
     "TRUP": {
       "currency": "USD",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "daily_close",
-      "price": 37.0099983215332,
+      "price": 37.650001525878906,
       "source": "Yahoo Finance (chart)",
       "symbol": "TRUP",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/TRUP?range=10d&interval=1d",
