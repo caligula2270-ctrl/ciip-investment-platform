@@ -1,6 +1,6 @@
 {
   "schema": "qvr-v5-evidence",
-  "generatedAt": "2026-12-16T19:29:51.704261+00:00",
+  "generatedAt": "2026-12-23T16:41:00.347457+00:00",
   "policyVersion": "5.0",
   "signalsAllowed": false,
   "companies": {
@@ -395,13 +395,6 @@
         "status": "computed",
         "observations": [
           {
-            "year": "2023-10-29",
-            "sbc": 130000000.0,
-            "acquisitionOutlay": 82000000.0,
-            "ownerFcf": 6961000000.0,
-            "ownerFcfPerShare": 23.709120843322523
-          },
-          {
             "year": "2024-10-27",
             "sbc": 208000000.0,
             "acquisitionOutlay": null,
@@ -414,29 +407,27 @@
             "acquisitionOutlay": 101000000.0,
             "ownerFcf": 5948000000.0,
             "ownerFcfPerShare": 21.891838793244794
+          },
+          {
+            "year": "2026-11-01",
+            "sbc": 163000000.0,
+            "acquisitionOutlay": 455000000.0,
+            "ownerFcf": 4671000000.0,
+            "ownerFcfPerShare": 17.248880182043855
           }
         ],
-        "normalizedOwnerFcfPerShare": 23.709120843322523,
+        "normalizedOwnerFcfPerShare": 21.891838793244794,
         "acquisitionHistoryComplete": false,
-        "normalizedDcfBase": 285.07,
-        "historicalOwnerPfcfMedian": 15.51,
-        "relativeHistoricalValue": 367.83,
-        "modelsDifferencePct": 29.0,
-        "revenueGrowthHypothesisPct": 5.15,
+        "normalizedDcfBase": 227.78,
+        "historicalOwnerPfcfMedian": 21.1,
+        "relativeHistoricalValue": 461.97,
+        "modelsDifferencePct": 102.8,
+        "revenueGrowthHypothesisPct": 1.62,
         "discountRatePct": 12,
         "terminalGrowthPct": 2.5,
-        "illustrativeValue": 318.18
+        "illustrativeValue": 321.45
       },
       "maintenanceGrowthCapex": [
-        {
-          "fiscalYearEnd": "2023-10-29",
-          "reportedCapexUSD": 1498000000.0,
-          "maintenanceActualUSD": null,
-          "growthActualUSD": null,
-          "separationStatus": "not_disclosed",
-          "maintenanceProxyMinUSD": null,
-          "maintenanceProxyMaxUSD": null
-        },
         {
           "fiscalYearEnd": "2024-10-27",
           "reportedCapexUSD": 1640000000.0,
@@ -454,18 +445,27 @@
           "separationStatus": "not_disclosed",
           "maintenanceProxyMinUSD": null,
           "maintenanceProxyMaxUSD": null
+        },
+        {
+          "fiscalYearEnd": "2026-11-01",
+          "reportedCapexUSD": 1144000000.0,
+          "maintenanceActualUSD": null,
+          "growthActualUSD": null,
+          "separationStatus": "not_disclosed",
+          "maintenanceProxyMinUSD": null,
+          "maintenanceProxyMaxUSD": null
         }
       ],
       "acquisitionCohorts": [
         {
-          "period": "2023-10-29",
-          "reportedAcquisitionCashUSD": 82000000.0,
+          "period": "2025-11-02",
+          "reportedAcquisitionCashUSD": 101000000.0,
           "realizedReturnPct": null,
           "returnStatus": "unallocatable_to_cohort"
         },
         {
-          "period": "2025-11-02",
-          "reportedAcquisitionCashUSD": 101000000.0,
+          "period": "2026-11-01",
+          "reportedAcquisitionCashUSD": 455000000.0,
           "realizedReturnPct": null,
           "returnStatus": "unallocatable_to_cohort"
         }
@@ -1013,51 +1013,42 @@
         "status": "computed",
         "observations": [
           {
-            "year": "2023-10-31",
-            "sbc": 135000000.0,
-            "acquisitionOutlay": 85000000.0,
-            "ownerFcf": 1076000000.0,
-            "ownerFcfPerShare": 6.0112059454995865
-          },
-          {
             "year": "2024-10-31",
             "sbc": 137000000.0,
             "acquisitionOutlay": 681000000.0,
-            "ownerFcf": 761000000.0,
-            "ownerFcfPerShare": 4.3485472160356355
+            "ownerFcf": 768000000.0,
+            "ownerFcfPerShare": 4.388547182320442
           },
           {
             "year": "2025-10-31",
             "sbc": 162000000.0,
             "acquisitionOutlay": 2022000000.0,
-            "ownerFcf": 1119000000.0,
-            "ownerFcfPerShare": 6.468186885245902
+            "ownerFcf": 1120000000.0,
+            "ownerFcfPerShare": 6.473984399375976
+          },
+          {
+            "year": "2026-10-31",
+            "sbc": 226000000.0,
+            "acquisitionOutlay": 33000000.0,
+            "ownerFcf": 1521000000.0,
+            "ownerFcfPerShare": 8.791937206639954
           }
         ],
-        "normalizedOwnerFcfPerShare": 6.0112059454995865,
+        "normalizedOwnerFcfPerShare": 6.473984399375976,
         "acquisitionHistoryComplete": true,
-        "normalizedDcfBase": 71.69,
-        "historicalOwnerPfcfMedian": 28.29,
-        "relativeHistoricalValue": 170.04,
-        "modelsDifferencePct": 137.2,
-        "revenueGrowthHypothesisPct": 4.95,
+        "normalizedDcfBase": 86.23,
+        "historicalOwnerPfcfMedian": 33.95,
+        "relativeHistoricalValue": 219.79,
+        "modelsDifferencePct": 154.9,
+        "revenueGrowthHypothesisPct": 7.69,
         "discountRatePct": 12,
         "terminalGrowthPct": 2.5,
-        "illustrativeValue": 111.03
+        "illustrativeValue": 139.65
       },
       "maintenanceGrowthCapex": [
         {
-          "fiscalYearEnd": "2023-10-31",
-          "reportedCapexUSD": 197000000.0,
-          "maintenanceActualUSD": null,
-          "growthActualUSD": null,
-          "separationStatus": "not_disclosed",
-          "maintenanceProxyMinUSD": null,
-          "maintenanceProxyMaxUSD": null
-        },
-        {
           "fiscalYearEnd": "2024-10-31",
-          "reportedCapexUSD": 154000000.0,
+          "reportedCapexUSD": 147000000.0,
           "maintenanceActualUSD": null,
           "growthActualUSD": null,
           "separationStatus": "not_disclosed",
@@ -1066,7 +1057,16 @@
         },
         {
           "fiscalYearEnd": "2025-10-31",
-          "reportedCapexUSD": 128000000.0,
+          "reportedCapexUSD": 127000000.0,
+          "maintenanceActualUSD": null,
+          "growthActualUSD": null,
+          "separationStatus": "not_disclosed",
+          "maintenanceProxyMinUSD": null,
+          "maintenanceProxyMaxUSD": null
+        },
+        {
+          "fiscalYearEnd": "2026-10-31",
+          "reportedCapexUSD": 139000000.0,
           "maintenanceActualUSD": null,
           "growthActualUSD": null,
           "separationStatus": "not_disclosed",
@@ -1076,12 +1076,6 @@
       ],
       "acquisitionCohorts": [
         {
-          "period": "2023-10-31",
-          "reportedAcquisitionCashUSD": 85000000.0,
-          "realizedReturnPct": null,
-          "returnStatus": "unallocatable_to_cohort"
-        },
-        {
           "period": "2024-10-31",
           "reportedAcquisitionCashUSD": 681000000.0,
           "realizedReturnPct": null,
@@ -1090,6 +1084,12 @@
         {
           "period": "2025-10-31",
           "reportedAcquisitionCashUSD": 2022000000.0,
+          "realizedReturnPct": null,
+          "returnStatus": "unallocatable_to_cohort"
+        },
+        {
+          "period": "2026-10-31",
+          "reportedAcquisitionCashUSD": 33000000.0,
           "realizedReturnPct": null,
           "returnStatus": "unallocatable_to_cohort"
         }
@@ -1102,7 +1102,7 @@
         "modelDerived": false,
         "marketImplied": false
       },
-      "historicalFcfMarginPct": 22.16,
+      "historicalFcfMarginPct": 23.85,
       "investmentReadiness": "needs_evidence",
       "blockers": [
         "No dated primary management revenue/FCF guidance",
@@ -1483,7 +1483,7 @@
         }
       ],
       "maintenanceGrowthCapex": [],
-      "reverseDcfImpliedGrowth": 29.0,
+      "reverseDcfImpliedGrowth": 29.04,
       "investmentReadiness": "needs_evidence",
       "automaticBuySignal": false,
       "blockers": [

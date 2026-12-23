@@ -1,6 +1,6 @@
 {
   "schema": "qvr-financial-bridge-v10",
-  "generatedAt": "2026-12-16T19:29:53.290817+00:00",
+  "generatedAt": "2026-12-23T16:41:02.222731+00:00",
   "signalsAllowed": false,
   "verifiedEquityTargets": 0,
   "models": {
@@ -194,17 +194,17 @@
       "approvedTarget": null,
       "scenarioBridge": {
         "bear": {
-          "FCFEProxyPerShare": 627.35,
+          "FCFEProxyPerShare": 622.63,
           "approvedEquityTarget": null,
           "status": "acquisition_cohort_yields_unvalidated"
         },
         "base": {
-          "FCFEProxyPerShare": 919.81,
+          "FCFEProxyPerShare": 912.88,
           "approvedEquityTarget": null,
           "status": "acquisition_cohort_yields_unvalidated"
         },
         "bull": {
-          "FCFEProxyPerShare": 1040.17,
+          "FCFEProxyPerShare": 1032.33,
           "approvedEquityTarget": null,
           "status": "acquisition_cohort_yields_unvalidated"
         }
@@ -266,23 +266,23 @@
       "approvedTarget": null,
       "scenarioBridge": {
         "bear": {
-          "operatingEnterpriseValuePerShare": 137.44,
-          "equityProxyExcludingLeasesPerShare": 162.16,
-          "equityProxyIncludingLeasesPerShare": 161.46,
+          "operatingEnterpriseValuePerShare": 137.57,
+          "equityProxyExcludingLeasesPerShare": 162.31,
+          "equityProxyIncludingLeasesPerShare": 161.62,
           "approvedEquityTarget": null,
           "status": "illustrative_mismatched_filing_dates"
         },
         "base": {
-          "operatingEnterpriseValuePerShare": 421.83,
-          "equityProxyExcludingLeasesPerShare": 446.55,
-          "equityProxyIncludingLeasesPerShare": 445.85,
+          "operatingEnterpriseValuePerShare": 422.23,
+          "equityProxyExcludingLeasesPerShare": 446.97,
+          "equityProxyIncludingLeasesPerShare": 446.28,
           "approvedEquityTarget": null,
           "status": "illustrative_mismatched_filing_dates"
         },
         "bull": {
-          "operatingEnterpriseValuePerShare": 833.3,
-          "equityProxyExcludingLeasesPerShare": 858.02,
-          "equityProxyIncludingLeasesPerShare": 857.32,
+          "operatingEnterpriseValuePerShare": 834.1,
+          "equityProxyExcludingLeasesPerShare": 858.84,
+          "equityProxyIncludingLeasesPerShare": 858.15,
           "approvedEquityTarget": null,
           "status": "illustrative_mismatched_filing_dates"
         }

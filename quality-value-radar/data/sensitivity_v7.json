@@ -1,6 +1,6 @@
 {
   "schema": "qvr-sensitivity-v7",
-  "generatedAt": "2026-12-16T19:29:53.188900+00:00",
+  "generatedAt": "2026-12-23T16:41:02.093892+00:00",
   "sourceVersion": "qvr-v6",
   "automaticBuyDecisions": false,
   "allValuesIllustrative": true,
@@ -8,9 +8,9 @@
     "ADBE": {
       "ticker": "ADBE",
       "currency": "USD",
-      "sourcePrice": 199.795,
-      "quoteDate": "2026-12-16",
-      "asOf": "2026-12-16",
+      "sourcePrice": 202.61,
+      "quoteDate": "2026-12-21",
+      "asOf": "2026-12-23",
       "baselineIndicativeValue": 424.73,
       "baselineLevel": "indicative",
       "verifiedMaintenanceGrowthSplit": false,
@@ -141,9 +141,9 @@
     "INTU": {
       "ticker": "INTU",
       "currency": "USD",
-      "sourcePrice": 270.315,
-      "quoteDate": "2026-12-16",
-      "asOf": "2026-12-16",
+      "sourcePrice": 276.47,
+      "quoteDate": "2026-12-21",
+      "asOf": "2026-12-23",
       "baselineIndicativeValue": 431.82,
       "baselineLevel": "indicative",
       "verifiedMaintenanceGrowthSplit": false,
@@ -274,9 +274,9 @@
     "CPRT": {
       "ticker": "CPRT",
       "currency": "USD",
-      "sourcePrice": 32.89,
-      "quoteDate": "2026-12-16",
-      "asOf": "2026-12-16",
+      "sourcePrice": 33.43,
+      "quoteDate": "2026-12-21",
+      "asOf": "2026-12-23",
       "baselineIndicativeValue": 33.22,
       "baselineLevel": "indicative",
       "verifiedMaintenanceGrowthSplit": false,
@@ -453,10 +453,10 @@
     "CSU.TO": {
       "ticker": "CSU.TO",
       "currency": "CAD",
-      "sourcePrice": 2816.0,
-      "quoteDate": "2026-12-16",
-      "asOf": "2026-12-16",
-      "baselineIndicativeValue": 1236.17,
+      "sourcePrice": 2798.49,
+      "quoteDate": "2026-12-21",
+      "asOf": "2026-12-23",
+      "baselineIndicativeValue": 1226.85,
       "baselineLevel": "preliminary",
       "verifiedMaintenanceGrowthSplit": false,
       "verifiedAcquisitionReturn": false,
@@ -471,22 +471,22 @@
         "valueCases": [
           {
             "fiveYearNetShareCagrPct": -1,
-            "approximateDCFBase": 1299.88,
+            "approximateDCFBase": 1290.08,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           },
           {
             "fiveYearNetShareCagrPct": 0,
-            "approximateDCFBase": 1236.17,
+            "approximateDCFBase": 1226.85,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           },
           {
             "fiveYearNetShareCagrPct": 1,
-            "approximateDCFBase": 1176.17,
+            "approximateDCFBase": 1167.31,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           },
           {
             "fiveYearNetShareCagrPct": 2.5,
-            "approximateDCFBase": 1092.59,
+            "approximateDCFBase": 1084.36,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           }
         ]
@@ -497,31 +497,31 @@
         "nonAdditiveCashSpendSensitivity": [
           {
             "futureAcquisitionBudgetAsPctPreAcquisitionFcf": 0,
-            "staticCashDistributionValuePerShare": 1236.17,
+            "staticCashDistributionValuePerShare": 1226.85,
             "growthHeldFixed": true,
             "notValuation": true
           },
           {
             "futureAcquisitionBudgetAsPctPreAcquisitionFcf": 15,
-            "staticCashDistributionValuePerShare": 1050.74,
+            "staticCashDistributionValuePerShare": 1042.82,
             "growthHeldFixed": true,
             "notValuation": true
           },
           {
             "futureAcquisitionBudgetAsPctPreAcquisitionFcf": 30,
-            "staticCashDistributionValuePerShare": 865.32,
+            "staticCashDistributionValuePerShare": 858.79,
             "growthHeldFixed": true,
             "notValuation": true
           },
           {
             "futureAcquisitionBudgetAsPctPreAcquisitionFcf": 50,
-            "staticCashDistributionValuePerShare": 618.09,
+            "staticCashDistributionValuePerShare": 613.42,
             "growthHeldFixed": true,
             "notValuation": true
           },
           {
             "futureAcquisitionBudgetAsPctPreAcquisitionFcf": 75,
-            "staticCashDistributionValuePerShare": 309.04,
+            "staticCashDistributionValuePerShare": 306.71,
             "growthHeldFixed": true,
             "notValuation": true
           }
@@ -539,10 +539,10 @@
     "ASML": {
       "ticker": "ASML",
       "currency": "USD",
-      "sourcePrice": 1320.0,
-      "quoteDate": "2026-12-16",
-      "asOf": "2026-12-16",
-      "baselineIndicativeValue": 344.3,
+      "sourcePrice": 1408.5601,
+      "quoteDate": "2026-12-21",
+      "asOf": "2026-12-23",
+      "baselineIndicativeValue": 344.63,
       "baselineLevel": "preliminary",
       "verifiedMaintenanceGrowthSplit": false,
       "verifiedAcquisitionReturn": false,
@@ -557,22 +557,22 @@
         "valueCases": [
           {
             "fiveYearNetShareCagrPct": -1,
-            "approximateDCFBase": 362.04,
+            "approximateDCFBase": 362.39,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           },
           {
             "fiveYearNetShareCagrPct": 0,
-            "approximateDCFBase": 344.3,
+            "approximateDCFBase": 344.63,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           },
           {
             "fiveYearNetShareCagrPct": 1,
-            "approximateDCFBase": 327.59,
+            "approximateDCFBase": 327.9,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           },
           {
             "fiveYearNetShareCagrPct": 2.5,
-            "approximateDCFBase": 304.31,
+            "approximateDCFBase": 304.6,
             "method": "Approximation applying 5Y share denominator to entire DCF, NOT a recomputed cash stream"
           }
         ]
@@ -592,9 +592,9 @@
     "DNP.WA": {
       "ticker": "DNP.WA",
       "currency": "PLN",
-      "sourcePrice": 36.03,
-      "quoteDate": "2026-12-16",
-      "asOf": "2026-12-16",
+      "sourcePrice": 37.45,
+      "quoteDate": "2026-12-23",
+      "asOf": "2026-12-23",
       "baselineIndicativeValue": 8.91,
       "baselineLevel": "preliminary",
       "verifiedMaintenanceGrowthSplit": false,
