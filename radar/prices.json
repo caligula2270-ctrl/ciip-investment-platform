@@ -1,17 +1,17 @@
 {
   "quotes": {
     "0001.HK": {
-      "price": 63.5,
+      "price": 64.0,
       "currency": "HKD",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/0001.HK/history/",
       "kind": "cierre"
     },
     "7974.T": {
-      "price": 9181.0,
+      "price": 9222.0,
       "currency": "JPY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/7974.T/history/",
       "kind": "cierre"
@@ -33,9 +33,9 @@
       "kind": "cierre"
     },
     "ALM.MC": {
-      "price": 10.6,
+      "price": 10.58,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/ALM.MC/history/",
       "kind": "cierre"
@@ -57,41 +57,41 @@
       "kind": "cierre"
     },
     "ATCO-A.ST": {
-      "price": 191.85,
+      "price": 195.2,
       "currency": "SEK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/ATCO-A.ST/history/",
       "kind": "cierre"
     },
     "ATYM.L": {
-      "price": 738.0,
+      "price": 749.5,
       "currency": "GBp",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/ATYM.L/history/",
       "kind": "cierre"
     },
     "BRAV3.SA": {
-      "price": 10.94,
+      "price": 10.89,
       "currency": "BRL",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/BRAV3.SA/history/",
       "kind": "cierre"
     },
     "BWE.OL": {
-      "price": 52.1,
+      "price": 52.0,
       "currency": "NOK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/BWE.OL/history/",
       "kind": "cierre"
     },
     "BWO.OL": {
-      "price": 45.85,
+      "price": 46.85,
       "currency": "NOK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/BWO.OL/history/",
       "kind": "cierre"
@@ -121,17 +121,17 @@
       "kind": "cierre"
     },
     "DAN.MI": {
-      "price": 57.5,
+      "price": 58.4,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/DAN.MI/history/",
       "kind": "cierre"
     },
     "DBG.PA": {
-      "price": 8.155,
+      "price": 8.3,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/DBG.PA/history/",
       "kind": "cierre"
@@ -145,9 +145,9 @@
       "kind": "cierre"
     },
     "DGE.L": {
-      "price": 1908.0,
+      "price": 1912.0,
       "currency": "GBp",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/DGE.L/history/",
       "kind": "cierre"
@@ -161,17 +161,17 @@
       "kind": "cierre"
     },
     "DNP.WA": {
-      "price": 36.97,
+      "price": 37.45,
       "currency": "PLN",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/DNP.WA/history/",
       "kind": "cierre"
     },
     "DOM.MC": {
-      "price": 2.8,
+      "price": 2.885,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/DOM.MC/history/",
       "kind": "cierre"
@@ -201,9 +201,9 @@
       "kind": "cierre"
     },
     "GEST.MC": {
-      "price": 3.205,
+      "price": 3.265,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/GEST.MC/history/",
       "kind": "cierre"
@@ -217,9 +217,9 @@
       "kind": "cierre"
     },
     "GRF.MC": {
-      "price": 9.74,
+      "price": 9.96,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/GRF.MC/history/",
       "kind": "cierre"
@@ -233,9 +233,9 @@
       "kind": "cierre"
     },
     "JDG.L": {
-      "price": 3272.0,
+      "price": 3290.0,
       "currency": "GBp",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/JDG.L/history/",
       "kind": "cierre"
@@ -257,9 +257,9 @@
       "kind": "cierre"
     },
     "MCM.MC": {
-      "price": 9.86,
+      "price": 9.94,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/MCM.MC/history/",
       "kind": "cierre"
@@ -273,9 +273,9 @@
       "kind": "cierre"
     },
     "MEL.MC": {
-      "price": 11.65,
+      "price": 11.72,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/MEL.MC/history/",
       "kind": "cierre"
@@ -289,9 +289,9 @@
       "kind": "cierre"
     },
     "SCYR.MC": {
-      "price": 4.486,
+      "price": 4.588,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/SCYR.MC/history/",
       "kind": "cierre"
@@ -305,17 +305,17 @@
       "kind": "cierre"
     },
     "TGS.OL": {
-      "price": 148.8,
+      "price": 150.0,
       "currency": "NOK",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/TGS.OL/history/",
       "kind": "cierre"
     },
     "TRE.MC": {
-      "price": 34.54,
+      "price": 35.16,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/TRE.MC/history/",
       "kind": "cierre"
@@ -329,9 +329,9 @@
       "kind": "cierre"
     },
     "TUB.MC": {
-      "price": 2.585,
+      "price": 2.65,
       "currency": "EUR",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/TUB.MC/history/",
       "kind": "cierre"
@@ -345,9 +345,9 @@
       "kind": "cierre"
     },
     "WIZZ.L": {
-      "price": 1100.0,
+      "price": 1115.068,
       "currency": "GBp",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/WIZZ.L/history/",
       "kind": "cierre"
@@ -363,6 +363,6 @@
   },
   "attemptedSymbols": 45,
   "successfulSymbols": 45,
-  "lastAttemptUTC": "2026-12-22T14:03:18Z",
+  "lastAttemptUTC": "2026-12-23T13:50:52Z",
   "note": "Cierres fechados procedentes del mismo proceso que Quality Value Radar. No son precios en tiempo real."
 }
