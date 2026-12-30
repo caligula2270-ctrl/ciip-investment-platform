@@ -1,6 +1,6 @@
 {
   "schema": "qvr-v5-evidence",
-  "generatedAt": "2026-12-23T16:41:00.347457+00:00",
+  "generatedAt": "2026-12-30T17:04:17.833519+00:00",
   "policyVersion": "5.0",
   "signalsAllowed": false,
   "companies": {
@@ -1483,7 +1483,7 @@
         }
       ],
       "maintenanceGrowthCapex": [],
-      "reverseDcfImpliedGrowth": 29.04,
+      "reverseDcfImpliedGrowth": 29.03,
       "investmentReadiness": "needs_evidence",
       "automaticBuySignal": false,
       "blockers": [

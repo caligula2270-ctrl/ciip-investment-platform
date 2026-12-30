@@ -1,6 +1,6 @@
 {
   "schema": "qvr-auto-v1",
-  "generatedAt": "2026-12-23T16:40:39.764240+00:00",
+  "generatedAt": "2026-12-30T17:04:01.202820+00:00",
   "source": "US SEC companyfacts; historical daily prices from Yahoo Finance",
   "methodology": "Conservative research screen, not a transaction recommendation.",
   "companies": {
@@ -146,9 +146,9 @@
       "valueFromHistoricalMultiple": 66.79,
       "fairValue": null,
       "quote": {
-        "price": 33.43,
+        "price": 34.09,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -197,7 +197,7 @@
       },
       "modelProFormaStatus": "not_adjusted",
       "legacyFairValue": 39.16,
-      "legacyMarginPct": 14.6,
+      "legacyMarginPct": 12.9,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -447,9 +447,9 @@
       "valueFromHistoricalMultiple": 943.32,
       "fairValue": null,
       "quote": {
-        "price": 1030.5601,
+        "price": 1056.83,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -547,7 +547,7 @@
         ]
       },
       "legacyFairValue": 534.97,
-      "legacyMarginPct": -92.6,
+      "legacyMarginPct": -97.5,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -740,9 +740,9 @@
       "valueFromHistoricalMultiple": 448.36,
       "fairValue": null,
       "quote": {
-        "price": 202.61,
+        "price": 205.01,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -840,7 +840,7 @@
         ]
       },
       "legacyFairValue": 354.92,
-      "legacyMarginPct": 42.9,
+      "legacyMarginPct": 42.2,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -1085,9 +1085,9 @@
       "valueFromHistoricalMultiple": 461.97,
       "fairValue": null,
       "quote": {
-        "price": 627.04,
+        "price": 636.11,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -1160,7 +1160,7 @@
         ]
       },
       "legacyFairValue": 332.65,
-      "legacyMarginPct": -88.5,
+      "legacyMarginPct": -91.2,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -1360,9 +1360,9 @@
       "valueFromHistoricalMultiple": 228.95,
       "fairValue": null,
       "quote": {
-        "price": 238.5,
+        "price": 239.68,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -1399,7 +1399,7 @@
         ]
       },
       "legacyFairValue": 140.68,
-      "legacyMarginPct": -69.5,
+      "legacyMarginPct": -70.4,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -1593,9 +1593,9 @@
       "valueFromHistoricalMultiple": 162.31,
       "fairValue": null,
       "quote": {
-        "price": 182.93,
+        "price": 166.64,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -1632,7 +1632,7 @@
         ]
       },
       "legacyFairValue": 94.59,
-      "legacyMarginPct": -93.4,
+      "legacyMarginPct": -76.2,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2112,9 +2112,9 @@
       "valueFromHistoricalMultiple": 738.44,
       "fairValue": null,
       "quote": {
-        "price": 276.47,
+        "price": 277.85,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -2212,7 +2212,7 @@
         ]
       },
       "legacyFairValue": 512.35,
-      "legacyMarginPct": 46.0,
+      "legacyMarginPct": 45.8,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2407,9 +2407,9 @@
       "valueFromHistoricalMultiple": 213.49,
       "fairValue": null,
       "quote": {
-        "price": 329.13,
+        "price": 302.36,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -2494,7 +2494,7 @@
         ]
       },
       "legacyFairValue": 148.01,
-      "legacyMarginPct": -122.4,
+      "legacyMarginPct": -104.3,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2692,9 +2692,9 @@
       "valueFromHistoricalMultiple": 434.73,
       "fairValue": null,
       "quote": {
-        "price": 641.9,
+        "price": 646.88,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -2792,7 +2792,7 @@
         ]
       },
       "legacyFairValue": 353.15,
-      "legacyMarginPct": -81.8,
+      "legacyMarginPct": -83.2,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -2990,9 +2990,9 @@
       "valueFromHistoricalMultiple": 258.05,
       "fairValue": null,
       "quote": {
-        "price": 241.25,
+        "price": 239.62,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -3090,7 +3090,7 @@
         ]
       },
       "legacyFairValue": 216.33,
-      "legacyMarginPct": -11.5,
+      "legacyMarginPct": -10.8,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -3286,9 +3286,9 @@
       "valueFromHistoricalMultiple": 99.19,
       "fairValue": null,
       "quote": {
-        "price": 299.03,
+        "price": 292.01,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -3386,7 +3386,7 @@
         ]
       },
       "legacyFairValue": 51.58,
-      "legacyMarginPct": -479.7,
+      "legacyMarginPct": -466.1,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -3585,9 +3585,9 @@
       "valueFromHistoricalMultiple": 262.66,
       "fairValue": null,
       "quote": {
-        "price": 81.68,
+        "price": 82.64,
         "currency": "USD",
-        "date": "2026-12-21",
+        "date": "2026-12-29",
         "source": "Yahoo Finance chart (sin garantía de disponibilidad)"
       },
       "marginOfSafetyPct": null,
@@ -3623,7 +3623,7 @@
         ]
       },
       "legacyFairValue": 146.98,
-      "legacyMarginPct": 44.4,
+      "legacyMarginPct": 43.8,
       "economicReview": {
         "status": "requires_reconciliation",
         "reportedFcfPerShare3y": [
@@ -3716,14 +3716,14 @@
   "attempted": 16,
   "enhancement": {
     "version": "2.0",
-    "generatedAt": "2026-12-23T16:40:57.213477+00:00",
+    "generatedAt": "2026-12-30T17:04:15.436409+00:00",
     "period": "Anual SEC + último 10-Q compatible",
     "roic": "NOPAT / capital invertido medio con tasa efectiva y arrendamientos si reportados",
     "enriched": 12
   },
   "economicUpgrade": {
     "version": "4.0-precheck",
-    "generatedAt": "2026-12-23T16:40:59.830220+00:00",
+    "generatedAt": "2026-12-30T17:04:17.551003+00:00",
     "reviewed": 16,
     "status": "No automatic discounts until owner FCF and M&A are reconciled"
   }
