@@ -1,7 +1,7 @@
 {
   "quotes": {
     "0001.HK": {
-      "price": 64.6,
+      "price": 64.45,
       "currency": "HKD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -17,7 +17,7 @@
       "kind": "cierre"
     },
     "AAON": {
-      "price": 83.0,
+      "price": 82.03,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -25,7 +25,7 @@
       "kind": "cierre"
     },
     "ADBE": {
-      "price": 200.8601,
+      "price": 202.2,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -41,7 +41,7 @@
       "kind": "cierre"
     },
     "AMZN": {
-      "price": 270.195,
+      "price": 270.02,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -49,7 +49,7 @@
       "kind": "cierre"
     },
     "ASML": {
-      "price": 1363.233,
+      "price": 1354.29,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -97,7 +97,7 @@
       "kind": "cierre"
     },
     "COST": {
-      "price": 1052.144,
+      "price": 1051.37,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -105,7 +105,7 @@
       "kind": "cierre"
     },
     "CPRT": {
-      "price": 33.64,
+      "price": 33.93,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -113,7 +113,7 @@
       "kind": "cierre"
     },
     "CSU.TO": {
-      "price": 2839.1499,
+      "price": 2764.28,
       "currency": "CAD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -137,7 +137,7 @@
       "kind": "cierre"
     },
     "DE": {
-      "price": 624.04,
+      "price": 615.51,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -153,7 +153,7 @@
       "kind": "cierre"
     },
     "DHR": {
-      "price": 236.24,
+      "price": 236.33,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -177,7 +177,7 @@
       "kind": "cierre"
     },
     "FIVE": {
-      "price": 164.055,
+      "price": 165.07,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -185,7 +185,7 @@
       "kind": "cierre"
     },
     "FOUR": {
-      "price": 40.16,
+      "price": 40.73,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -193,7 +193,7 @@
       "kind": "cierre"
     },
     "FRPH": {
-      "price": 18.21,
+      "price": 17.32,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -209,7 +209,7 @@
       "kind": "cierre"
     },
     "GLNG": {
-      "price": 45.775,
+      "price": 45.91,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -225,7 +225,7 @@
       "kind": "cierre"
     },
     "INTU": {
-      "price": 276.04,
+      "price": 274.99,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -241,7 +241,7 @@
       "kind": "cierre"
     },
     "KEYS": {
-      "price": 299.01,
+      "price": 295.01,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -249,7 +249,7 @@
       "kind": "cierre"
     },
     "KNSL": {
-      "price": 404.765,
+      "price": 405.23,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -265,7 +265,7 @@
       "kind": "cierre"
     },
     "MEDP": {
-      "price": 646.59,
+      "price": 646.32,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -281,7 +281,7 @@
       "kind": "cierre"
     },
     "RMD": {
-      "price": 236.295,
+      "price": 237.44,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -297,9 +297,9 @@
       "kind": "cierre"
     },
     "STVN": {
-      "price": 14.99,
+      "price": 15.08,
       "currency": "USD",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
       "sourceUrl": "https://finance.yahoo.com/quote/STVN/history/",
       "kind": "cierre"
@@ -321,7 +321,7 @@
       "kind": "cierre"
     },
     "TRUP": {
-      "price": 38.74,
+      "price": 38.65,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -337,7 +337,7 @@
       "kind": "cierre"
     },
     "TXN": {
-      "price": 286.16,
+      "price": 283.62,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -353,7 +353,7 @@
       "kind": "cierre"
     },
     "ZTS": {
-      "price": 82.372,
+      "price": 82.14,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Yahoo Finance chart (sin garantía de disponibilidad)",
@@ -363,6 +363,6 @@
   },
   "attemptedSymbols": 45,
   "successfulSymbols": 45,
-  "lastAttemptUTC": "2026-12-31T14:33:56Z",
+  "lastAttemptUTC": "2027-01-01T14:58:30Z",
   "note": "Cierres fechados procedentes del mismo proceso que Quality Value Radar. No son precios en tiempo real."
 }
