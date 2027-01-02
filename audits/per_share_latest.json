@@ -1,7 +1,7 @@
 {
   "schema": "ciip-per-share-valuation-v1",
-  "generated_at": "2027-01-01T03:51:44.256316+00:00",
-  "as_of": "2027-01-01",
+  "generated_at": "2027-01-02T03:32:56.777410+00:00",
+  "as_of": "2027-01-02",
   "source_review_as_of": "2026-11-28",
   "evidence_urls": {
     "inputs": "audits/per_share_inputs.json",
@@ -15,7 +15,7 @@
     "MSFT": {
       "ticker": "MSFT",
       "company": "Microsoft",
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "quote": {
         "currency": "USD",
         "date": "2026-12-31",
@@ -201,7 +201,7 @@
     "ADBE": {
       "ticker": "ADBE",
       "company": "Adobe",
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "quote": {
         "currency": "USD",
         "date": "2026-12-31",
@@ -374,7 +374,7 @@
     "V": {
       "ticker": "V",
       "company": "Visa",
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "quote": {
         "currency": "USD",
         "date": "2026-12-31",
@@ -599,7 +599,7 @@
     "MA": {
       "ticker": "MA",
       "company": "Mastercard",
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "quote": {
         "currency": "USD",
         "date": "2026-12-31",
@@ -781,7 +781,7 @@
     "TXN": {
       "ticker": "TXN",
       "company": "Texas Instruments",
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "quote": {
         "currency": "USD",
         "date": "2026-12-31",
